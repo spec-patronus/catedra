@@ -1,0 +1,12 @@
+# Secretos y datos personales de scripts
+scripts/correos.txt
+scripts/client_desktop.json
+scripts/*token*
+scripts/token.json
+scripts/token.pickle
+*.token.json
+
+# Secretos del backend
+backend/.env
+backend/client_secret*.json
+backend/db.sqlite3

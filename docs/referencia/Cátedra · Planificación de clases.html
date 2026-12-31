@@ -1,0 +1,145 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cátedra · Planificación de clases</title>
+<meta name="claude:search" content="Editor y generador de planes de clase semanales para docentes universitarios. Se elige la unidad del sílabus y una técnica del repertorio institucional, y las fases se completan solas. Guarda los planes en el navegador. Estilo de panel de trabajo con modo claro y oscuro.">
+<style>
+:root{--bg:#F4F6F9;--pn:#fff;--ink:#0F1B24;--mu:#5A6B78;--ln:#D0D8E0;--ac:#1F4FD8;--ac2:#C47A00;--gr:#E8EEF3;--ok:#2FA84F;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0B121A;--pn:#121C28;--ink:#E8F0F7;--mu:#8FA3B5;--ln:#243444;--ac:#7BA0FF;--ac2:#FFB547;--gr:#1A2836;--ok:#3ECF63;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0B121A;--pn:#121C28;--ink:#E8F0F7;--mu:#8FA3B5;--ln:#243444;--ac:#7BA0FF;--ac2:#FFB547;--gr:#1A2836;--ok:#3ECF63;color-scheme:dark}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;display:flex}
+button,input,select,textarea{font:inherit;color:inherit}
+input,select,textarea{background:var(--bg);border:1px solid var(--ln);border-radius:9px;padding:7px 10px;width:100%;min-width:0}
+textarea{resize:vertical;min-height:62px}
+:focus-visible{outline:2px solid var(--ac);outline-offset:1px}
+aside{width:270px;flex:none;border-right:1px solid var(--ln);background:var(--pn);display:flex;flex-direction:column;padding:14px;gap:10px;overflow:auto}
+aside h1{font-size:17px;margin:0}aside small{color:var(--mu)}
+main{flex:1;min-width:0;overflow:auto;padding:18px 22px 60px}
+.btn{border:1px solid var(--ln);background:var(--pn);border-radius:9px;padding:7px 12px;cursor:pointer;font-weight:500}
+.btn:hover{border-color:var(--ac)}.btn.p{background:var(--ac);border-color:var(--ac);color:#fff}.btn.x{color:#c33}
+.pl{border:1px solid var(--ln);border-radius:10px;padding:9px 11px;cursor:pointer;background:var(--bg)}
+.pl.on{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 10%,var(--pn))}.pl b{display:block}.pl small{color:var(--mu)}
+.card{background:var(--pn);border:1px solid var(--ln);border-radius:14px;padding:14px 16px;margin-bottom:14px}
+h2{font-size:15px;margin:0 0 10px;color:var(--ac)}h3{font-size:13px;margin:12px 0 6px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+label{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--mu)}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px}.bar .sp{flex:1}
+.tag{display:inline-block;background:var(--gr);border-radius:99px;padding:2px 9px;font-size:12px;color:var(--mu)}
+.chk{display:flex;gap:8px;align-items:flex-start;padding:5px 0;border-bottom:1px dashed var(--ln)}.chk input{width:auto;margin-top:4px}
+.chk span{flex:1}
+table{width:100%;border-collapse:collapse}td,th{border:1px solid var(--ln);padding:6px;vertical-align:top;text-align:left}
+th{background:var(--gr);font-size:12px}td.f{width:20%;font-weight:600;background:color-mix(in srgb,var(--ac) 6%,var(--pn))}
+.fix{color:var(--mu);font-size:12.5px}.ok{color:var(--ok)}
+.tc{border:1px solid var(--ac);border-radius:12px;padding:10px;margin-bottom:10px}
+.hd{display:flex;gap:8px;align-items:center;margin-bottom:6px}.hd select{flex:1}
+.sc{overflow-x:auto}
+@media(max-width:760px){body{flex-direction:column}aside{width:auto;border-right:0;border-bottom:1px solid var(--ln);max-height:34vh}main{padding:14px}}
+</style></head><body>
+<aside>
+<div><h1>Planificación</h1><small>Sílabus + Repertorio ULSA</small></div>
+<button class="btn p" id="nuevo">+ Nuevo plan</button>
+<div id="lista" style="display:grid;gap:8px"></div>
+</aside>
+<main id="ed"></main>
+<script>
+/* ===== DATOS: Sílabus (ejemplo editable) ===== */
+const SIL={asig:"Termodinámica",carreras:"Ingeniería Mecánica",unidades:[
+{n:"Unidad I: Conceptos y primera ley",cont:["Sistemas, propiedades y estados","Calor, trabajo y energía","Primera ley para sistemas cerrados"],obj:["Identificar sistemas y propiedades termodinámicas","Aplicar el balance de energía a sistemas cerrados","Calcular calor y trabajo en procesos básicos"]},
+{n:"Unidad II: Segunda ley y entropía",cont:["Enunciados de la segunda ley","Ciclos y eficiencia","Entropía y procesos reversibles"],obj:["Analizar la eficiencia de ciclos térmicos","Evaluar la reversibilidad de un proceso","Proponer mejoras a un ciclo con evidencia"]}]};
+/* ===== DATOS: Repertorio (Catálogo A: código, nombre, fases) ===== */
+const A=[["A01","Estudio de Caso",["Presentación del caso","Análisis","Propuesta","Discusión y síntesis"]],
+["A02","Aprendizaje Basado en Problemas",["Presentación del problema","Definición de necesidades","Indagación y análisis","Solución y comunicación","Reflexión y retroalimentación"]],
+["A03","Aprendizaje Basado en Proyectos",["Desafío y propósito","Planificación","Investigación y diseño","Desarrollo y revisión","Presentación y reflexión"]],
+["A04","Aprendizaje-Servicio",["Identificación de la necesidad","Diseño del servicio","Implementación","Reflexión y valoración","Comunicación"]],
+["A05","Aprendizaje Cooperativo",["Orientación y agrupamiento","Trabajo cooperativo","Puesta en común","Síntesis y evaluación"]],
+["A06","Corrillos",["Preparación","Estudio en equipo","Presentación en plenario","Conclusión"]],
+["A07","Discusión Guiada",["Preparación","Intercambio","Contraste","Cierre"]],
+["A08","Conversatorio",["Preparación del conversatorio","Diálogo entre especialistas","Preguntas de la audiencia","Síntesis"]],
+["A09","Debate Académico",["Proposición y criterios","Preparación","Debate","Síntesis crítica"]],
+["A10","Exposición Dialogada y Preguntas de Verificación",["Propósito y activación","Exposición por segmentos","Aplicación breve","Síntesis"]],
+["A11","Instrucción entre Pares",["Pregunta conceptual","Discusión entre pares","Nueva respuesta","Explicación y cierre"]],
+["A12","Indagación Guiada",["Pregunta de indagación","Exploración de evidencias","Interpretación","Comunicación y revisión"]],
+["A13","La Demostración",["Preparación","Modelado","Práctica guiada","Verificación"]],
+["A14","Laboratorio",["Guía y preparación","Experimentación y registro","Análisis de resultados","Reporte de laboratorio","Discusión y transferencia"]],
+["A15","Taller",["Consigna y especificaciones","Planificación del trabajo","Ejecución técnica","Control y ajuste","Entrega y reflexión"]],
+["A16","Lectura Dirigida",["Orientaciones","Ejecución y asesoría","Refuerzo o retroalimentación"]],
+["A17","Lectura Comentada",["Preparación de la lectura","Lectura y análisis","Conclusiones"]],
+["A18","Foro de Análisis de Vídeo",["Propósito de observación","Visualización","Análisis","Síntesis"]],
+["A19","Visita de Campo",["Preparación","Observación","Análisis posterior","Comunicación"]],
+["A20","Simulación",["Diseño del escenario","Ejecución","Pausa y análisis","Repetición o transferencia","Debriefing (Reflexión)"]],
+["A21","Juego de Roles",["Situación y propósito","Preparación de roles","Representación","Análisis y retroalimentación","Transferencia"]],
+["A22","Aprendizaje Invertido",["Preparación previa","Comprobación inicial","Aplicación en clase","Retroalimentación y síntesis"]],
+["A23","Gamificación de una Secuencia",["Objetivo y reglas","Desafíos","Progreso","Cierre reflexivo"]],
+["A24","Lluvia de Ideas",["Introducción","Generación de ideas","Aclaración y agrupación","Análisis y selección"]],
+["A25","SCAMPER",["Selección del foco","Preguntas SCAMPER","Organización de alternativas","Selección y desarrollo"]],
+["A26","Organizadores Gráficos",["Consigna y criterios","Construcción","Explicación","Revisión"]],
+["A27","Resolución de Ejercicios y Problemas",["Presentación de la tarea","Modelado o estrategia","Resolución","Verificación y transferencia"]]];
+/* Acciones sugeridas de la ficha (docente / estudiantes). Se completan para el resto de técnicas igual. */
+const ACC={A01:[["Delimita el propósito, entrega el caso y aclara datos, límites y producto esperado.","Leen el caso, identifican datos relevantes y formulan preguntas."],["Orienta la identificación del problema y pide distinguir hechos, supuestos y evidencias.","Analizan individualmente o en equipos y comparan interpretaciones."],["Solicita alternativas justificadas con criterios explícitos.","Valoran opciones y preparan una decisión o recomendación."],["Modera la puesta en común, contrasta argumentos y ofrece retroalimentación.","Presentan su razonamiento, escuchan otras perspectivas y revisan conclusiones."]],
+A05:[["Explica tarea, criterios, tiempo y roles; forma equipos equilibrados.","Se organizan, comprueban la consigna y asumen responsabilidades."],["Monitorea el avance, formula preguntas y brinda apoyo sin resolver la tarea.","Intercambian ideas, elaboran el producto y se aseguran de que todos comprendan."],["Solicita productos o reportes y facilita la comparación entre equipos.","Comparten resultados y responden a preguntas del grupo."],["Integra hallazgos y guía la reflexión sobre el trabajo en equipo.","Identifican aprendizajes, aportes individuales y ajustes para futuras tareas."]],
+A27:[["Aclara datos, propósito, condiciones y criterios de respuesta.","Interpretan la tarea e identifican qué información necesitan."],["Modela un ejemplo o solicita planificar el procedimiento.","Siguen el razonamiento, comparan estrategias y plantean preguntas."],["Acompaña sin anticipar la solución y detecta errores frecuentes.","Resuelven individualmente o en equipo y justifican los pasos."],["Pide comprobar el resultado y aplicar el método en una variación.","Verifican, corrigen y explican qué procedimiento usarían en otro caso."]]};
+const B=[["B01","Ticket de salida 3-2-1","Responden individualmente: tres aprendizajes, dos aspectos relevantes y una duda. El docente recoge y retoma las dudas prioritarias. (3-5 min)"],["B02","Síntesis interactiva","En parejas o equipos construyen y comunican una explicación, esquema o lista conectada de las ideas centrales. (5-8 min)"],["B03","Respuestas 5-3-2","Cinco ideas individuales, tres esenciales por equipo y dos conclusiones compartidas. (5-8 min)"],["B04","¿Qué aprendí y qué me gustaría aprender?","Cada estudiante escribe un aprendizaje logrado y una pregunta o tema por profundizar. (3-5 min)"],["B05","Tormenta de nieve","Respuesta anónima por escrito a una pregunta focal; se leen y contrastan algunas. (5-7 min)"],["B06","Resumen de 20 palabras","Síntesis individual de la idea central en hasta veinte palabras. (3-5 min)"],["B07","Paseo por la galería","Los equipos observan productos con criterios y registran una mejora. (5-10 min)"],["B08","¿Y qué significa?","Explican qué significa el concepto, por qué importa y un ejemplo de aplicación. (3-5 min)"],["B09","Pase el objeto","Ronda oral con turnos para compartir una idea, pregunta o conclusión. (5-8 min)"],["B10","Dos logros y una mejora","Registran dos logros y una mejora concreta según criterios conocidos. (4-6 min)"],["B11","Pelota reflexiva","Ronda breve con preguntas orientadoras para recuperar aprendizajes y dudas. (4-6 min)"],["B12","Chequeo del semáforo","Indican con un color su nivel de comprensión y qué requieren aclarar. (2-4 min)"],["B13","Discurso de ascensor","Síntesis oral de 30-60 s con idea central, relevancia y aplicación. (3-5 min)"],["B14","Diario de aprendizaje","Registro breve: qué comprendí, qué dificultad tuve, cómo lo aplicaría. (4-6 min)"]];
+/* Actividades de inicio: 1,2,3,4,7 = texto institucional fijo; 5,6,8 = contextualización semanal (según nota del formato) */
+const INI=["Bienvenida y disposición para el aprendizaje","Registro de asistencia","Presentación del propósito de aprendizaje","Recuperación y enlace","Retroalimentación y orientación para la mejora","Activación de saberes previos","Encuadre didáctico","Transversalización de contenidos socioafectivos"];
+const FIJO=[0,1,2,3,6];
+const EV={"Función de la Evaluación":["Diagnóstica","Formativa","Sumativa"],"Modalidad de Evaluación":["Presencial","Virtual","Mixta"],"Forma de Participar":["Individual","Parejas","Equipos","Grupal"],"Agente Evaluador":["Heteroevaluación","Coevaluación","Autoevaluación"],"Enfoque Evaluativo":["Conceptual","Procedimental","Actitudinal","Integral"],"Ponderación":["Sin ponderación","5 %","10 %","15 %","20 %"]};
+const AUTO=["Resolución de ejercicios aplicados","Desarrollo de proyecto","Elaboración de organizadores gráficos","Lectura complementaria","Creación de contenido","Estudios de caso","Investigaciones"];
+const POST=["Compartir material de estudio en Classroom","Brindar atención a estudiantes","Asignar actividades extraclases","Revisar evaluaciones y registrarlas en el SIGA","Entrega de recursos didácticos utilizados"];
+/* ===== ESTADO ===== */
+const K="catedra.planes";let P=[],cur=null;
+try{P=JSON.parse(localStorage.getItem(K)||"[]")}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(P))}catch(e){}};
+const $=s=>document.querySelector(s),h=t=>String(t??"").replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const mk=u=>({id:Date.now()+"",asig:SIL.asig,carreras:SIL.carreras,doc:"",desde:"",hasta:"",u:u??0,freq:"",modal:"Presencial",
+cont:SIL.unidades[u??0].cont.slice(),obj:SIL.unidades[u??0].obj.slice(),recursos:"",i5:"",i6:"",i8:"",
+tec:[{c:"A01",f:fases("A01")}],cierre:"B01",cdesc:B[0][2],ev:{},auto:[],post:[],obs:""});
+function fases(c){const t=A.find(x=>x[0]==c);return t[2].map((n,i)=>({n,d:ACC[c]?.[i]?.[0]||"",e:ACC[c]?.[i]?.[1]||""}))}
+/* ===== RENDER ===== */
+function lista(){$("#lista").innerHTML=P.map(p=>`<div class="pl ${p.id==cur?"on":""}" data-id="${p.id}"><b>${h(p.asig)}</b><small>${h(SIL.unidades[p.u].n.split(":")[0])} · ${h(p.desde||"sin fecha")}</small></div>`).join("")||'<small>Aún no hay planes guardados.</small>'}
+function sel(id,opts,val,cls=""){return `<select data-k="${id}" ${cls}>${opts.map(o=>`<option ${o==val?"selected":""}>${h(o)}</option>`).join("")}</select>`}
+function ed(){const p=P.find(x=>x.id==cur),m=$("#ed");if(!p){m.innerHTML='<div class="card">Crea un plan nuevo o selecciona uno guardado.</div>';return}
+const U=SIL.unidades[p.u];
+m.innerHTML=`<div class="bar"><h2 style="margin:0;font-size:20px;color:var(--ink)">Plan de clases semanal</h2><span class="tag">Guardado automático</span><span class="sp"></span><button class="btn" id="dup">Duplicar</button><button class="btn p" id="gen">Generar desde sílabus</button><button class="btn x" id="del">Eliminar</button></div>
+<div class="card"><h2>1 · Datos generales</h2><div class="g">
+<label>Asignatura<input data-k="asig" value="${h(p.asig)}"></label>
+<label>Unidad de aprendizaje (sílabus)<select data-k="u">${SIL.unidades.map((u,i)=>`<option value="${i}" ${i==p.u?"selected":""}>${h(u.n)}</option>`).join("")}</select></label>
+<label>Del<input type="date" data-k="desde" value="${p.desde}"></label><label>Al<input type="date" data-k="hasta" value="${p.hasta}"></label>
+<label>Facilitador (docente)<input data-k="doc" value="${h(p.doc)}"></label><label>Carreras<input data-k="carreras" value="${h(p.carreras)}"></label>
+<label>Frecuencia semanal<input data-k="freq" value="${h(p.freq)}" placeholder="Ej. 2 encuentros"></label><label>Modalidad${sel("modal",["Presencial","Virtual","Mixta"],p.modal)}</label></div></div>
+<div class="card"><h2>2 · Contenidos a desarrollar <small class="tag">del sílabus</small></h2>${U.cont.map(c=>`<div class="chk"><input type="checkbox" data-c="cont" value="${h(c)}" ${p.cont.includes(c)?"checked":""}><span>${h(c)}</span></div>`).join("")}</div>
+<div class="card"><h2>3 · Objetivos de aprendizaje <small class="tag">del sílabus</small></h2>${U.obj.map(c=>`<div class="chk"><input type="checkbox" data-c="obj" value="${h(c)}" ${p.obj.includes(c)?"checked":""}><span>${h(c)}</span></div>`).join("")}</div>
+<div class="card"><h2>4 · Actividades de aprendizaje</h2>
+<h3>4.1 Preparación</h3><label>Recursos didácticos requeridos<input data-k="recursos" value="${h(p.recursos)}"></label>
+<h3>4.2 Inicio (≈15 min)</h3><div class="sc"><table><tr><th style="width:34%">Actividad</th><th>Descripción</th></tr>${INI.map((a,i)=>`<tr><td class="f">${i+1}. ${a}</td><td>${FIJO.includes(i)?'<span class="fix">Texto institucional fijo (se incluye automáticamente al exportar)</span>':`<textarea data-k="i${i+1}" placeholder="Contextualización semanal…">${h(p["i"+(i+1)])}</textarea>`}</td></tr>`).join("")}</table></div>
+<h3>4.3 Desarrollo (≈60 min)</h3>${p.tec.map((t,n)=>`<div class="tc"><div class="hd"><b>Técnica ${n+1}</b><select data-t="${n}">${A.map(a=>`<option value="${a[0]}" ${a[0]==t.c?"selected":""}>${a[0]} ${h(a[1])}</option>`).join("")}</select>${p.tec.length>1?`<button class="btn x" data-rt="${n}">Quitar</button>`:""}</div>
+<div class="sc"><table><tr><th style="width:22%">Fase</th><th>Acción del docente</th><th>Participación del estudiantado</th></tr>${t.f.map((f,j)=>`<tr><td class="f">${j+1}. ${h(f.n)}</td><td><textarea data-f="${n}.${j}.d">${h(f.d)}</textarea></td><td><textarea data-f="${n}.${j}.e">${h(f.e)}</textarea></td></tr>`).join("")}</table></div></div>`).join("")}
+${p.tec.length<2?'<button class="btn" id="add2">+ Segunda técnica</button>':""}
+<h3>4.4 Actividades finales (≈25 min)</h3><div class="g"><div><b>A. Aplicación y tipo de evaluación</b>${Object.entries(EV).map(([k,o])=>`<label>${k}${sel("ev."+k,["—",...o],p.ev[k]||"—")}</label>`).join("")}</div>
+<div><b>B. Consolidación del aprendizaje</b><label>Actividad<select data-k="cierre">${B.map(b=>`<option value="${b[0]}" ${b[0]==p.cierre?"selected":""}>${b[0]} ${h(b[1])}</option>`).join("")}</select></label><label>Descripción<textarea data-k="cdesc" style="min-height:130px">${h(p.cdesc)}</textarea></label></div>
+<div><b>C. Autoestudio</b>${AUTO.map(a=>`<div class="chk"><input type="checkbox" data-c="auto" value="${h(a)}" ${p.auto.includes(a)?"checked":""}><span>${a}</span></div>`).join("")}</div>
+<div><b>D. Postclase y acompañamiento</b>${POST.map(a=>`<div class="chk"><input type="checkbox" data-c="post" value="${h(a)}" ${p.post.includes(a)?"checked":""}><span>${a}</span></div>`).join("")}</div></div></div>
+<div class="card"><h2>5 · Observaciones</h2><textarea data-k="obs">${h(p.obs)}</textarea></div>`}
+/* ===== EVENTOS ===== */
+function set(p,k,v){if(k.startsWith("ev."))p.ev[k.slice(3)]=v;else p[k]=v}
+document.addEventListener("input",e=>{const p=P.find(x=>x.id==cur),t=e.target;if(!p)return;
+if(t.dataset.f){const[n,j,w]=t.dataset.f.split(".");p.tec[n].f[j][w]=t.value}
+else if(t.dataset.k&&t.tagName!="SELECT")set(p,t.dataset.k,t.value);else return;save();lista()});
+document.addEventListener("change",e=>{const p=P.find(x=>x.id==cur),t=e.target;if(!p)return;
+if(t.dataset.c){const a=p[t.dataset.c];t.checked?a.push(t.value):a.splice(a.indexOf(t.value),1)}
+else if(t.dataset.t!=null){const c=t.value;p.tec[t.dataset.t]={c,f:fases(c)};ed()}
+else if(t.dataset.k=="u"){p.u=+t.value;p.cont=SIL.unidades[p.u].cont.slice();p.obj=SIL.unidades[p.u].obj.slice();ed()}
+else if(t.dataset.k=="cierre"){p.cierre=t.value;p.cdesc=B.find(b=>b[0]==t.value)[2];ed()}
+else if(t.dataset.k){set(p,t.dataset.k,t.value)}else return;save();lista()});
+document.addEventListener("click",e=>{const t=e.target,p=P.find(x=>x.id==cur);
+const pl=t.closest(".pl");if(pl){cur=pl.dataset.id;lista();ed();return}
+if(t.id=="nuevo"){const n=mk();P.unshift(n);cur=n.id}
+else if(!p)return;
+else if(t.id=="dup"){const n=JSON.parse(JSON.stringify(p));n.id=Date.now()+"";P.unshift(n);cur=n.id}
+else if(t.id=="gen"){const q=mk(p.u);Object.assign(p,{cont:q.cont,obj:q.obj,tec:q.tec,cierre:q.cierre,cdesc:q.cdesc})}
+else if(t.id=="del"){if(t.dataset.s){P=P.filter(x=>x.id!=cur);cur=P[0]?.id}else{t.dataset.s=1;t.textContent="¿Seguro?";return}}
+else if(t.id=="add2")p.tec.push({c:"A27",f:fases("A27")});
+else if(t.dataset.rt!=null)p.tec.splice(+t.dataset.rt,1);
+else return;save();lista();ed()});
+cur=P[0]?.id;if(!P.length){const n=mk();P.push(n);cur=n.id;save()}
+lista();ed();
+</script></body></html>

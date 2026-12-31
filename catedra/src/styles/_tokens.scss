@@ -1,0 +1,166 @@
+:root,
+:root[data-theme='light'] {
+  --bg: #EBF3EE;
+  --pn: #FFFFFF;
+  --ink: #0D2016;
+  --mu: #3D594B;
+  --ln: #A7C4B1;
+  --ac: #1B5E42;
+  --ac2: #4B8E6C;
+  --gr: #D2E4D7;
+  --ok: #1B7A47;
+  --warn: #94620E;
+  --bad: #C43646;
+  --surface-base: #E2EDE6;
+  --surface-chrome: #D2E2D8;
+  --surface-elev: #F3F9F5;
+  --surface-input: #FFFFFF;
+  --surface-canvas: var(--surface-base);
+  --shadow: 0 4px 20px -6px rgba(13, 32, 22, 0.14);
+  --shadow-lg: 0 18px 40px -16px rgba(13, 32, 22, 0.22);
+  --neu-shadow-raised:
+    6px 6px 14px rgba(13, 32, 22, 0.11),
+    -6px -6px 14px rgba(255, 255, 255, 0.85);
+  --neu-shadow-sm:
+    3px 3px 8px rgba(13, 32, 22, 0.09),
+    -3px -3px 8px rgba(255, 255, 255, 0.82);
+  --neu-shadow-inset:
+    inset 1.5px 1.5px 4px rgba(13, 32, 22, 0.08),
+    inset -1.5px -1.5px 4px rgba(255, 255, 255, 0.9);
+  --glass-bg: rgba(246, 252, 248, 0.82);
+  --glass-bg-strong: rgba(250, 253, 251, 0.97);
+  --glass-border: 1px solid rgba(167, 196, 177, 0.72);
+  --glass-blur: blur(12px) saturate(1.15);
+  --glass-blur-sm: blur(8px) saturate(1.1);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #0A140F;
+    --pn: #14261D;
+    --ink: #ECF7F1;
+    --mu: #9BC0AB;
+    --ln: #315643;
+    --ac: #2E855C;
+    --ac2: #8FD4B0;
+    --gr: #203A2D;
+    --ok: #5ED492;
+    --warn: #EAB854;
+    --bad: #FF7A85;
+    --surface-base: #0A140F;
+    --surface-chrome: #0F2118;
+    --surface-elev: #1B3327;
+    --surface-input: #0D1C15;
+    --surface-canvas: var(--surface-base);
+    --shadow: 0 4px 24px -6px rgba(0, 0, 0, 0.5);
+    --shadow-lg: 0 20px 48px -16px rgba(0, 0, 0, 0.62);
+    --neu-shadow-raised:
+      6px 6px 16px rgba(0, 0, 0, 0.48),
+      -4px -4px 12px rgba(143, 212, 176, 0.05);
+    --neu-shadow-sm:
+      3px 3px 9px rgba(0, 0, 0, 0.42),
+      -2px -2px 7px rgba(143, 212, 176, 0.04);
+    --neu-shadow-inset:
+      inset 2px 2px 6px rgba(0, 0, 0, 0.52),
+      inset -2px -2px 5px rgba(143, 212, 176, 0.04);
+    --glass-bg: rgba(18, 35, 26, 0.8);
+    --glass-bg-strong: rgba(18, 35, 26, 0.97);
+    --glass-border: 1px solid rgba(143, 212, 176, 0.18);
+    --glass-blur: blur(12px) saturate(1.15);
+    --glass-blur-sm: blur(8px) saturate(1.1);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme='dark'] {
+  --bg: #0A140F;
+  --pn: #14261D;
+  --ink: #ECF7F1;
+  --mu: #9BC0AB;
+  --ln: #315643;
+  --ac: #2E855C;
+  --ac2: #8FD4B0;
+  --gr: #203A2D;
+  --ok: #5ED492;
+  --warn: #EAB854;
+  --bad: #FF7A85;
+  --surface-base: #0A140F;
+  --surface-chrome: #0F2118;
+  --surface-elev: #1B3327;
+  --surface-input: #0D1C15;
+  --surface-canvas: var(--surface-base);
+  --shadow: 0 4px 24px -6px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 20px 48px -16px rgba(0, 0, 0, 0.62);
+  --neu-shadow-raised:
+    6px 6px 16px rgba(0, 0, 0, 0.48),
+    -4px -4px 12px rgba(143, 212, 176, 0.05);
+  --neu-shadow-sm:
+    3px 3px 9px rgba(0, 0, 0, 0.42),
+    -2px -2px 7px rgba(143, 212, 176, 0.04);
+  --neu-shadow-inset:
+    inset 2px 2px 6px rgba(0, 0, 0, 0.52),
+    inset -2px -2px 5px rgba(143, 212, 176, 0.04);
+  --glass-bg: rgba(18, 35, 26, 0.8);
+  --glass-bg-strong: rgba(18, 35, 26, 0.97);
+  --glass-border: 1px solid rgba(143, 212, 176, 0.18);
+  --glass-blur: blur(12px) saturate(1.15);
+  --glass-blur-sm: blur(8px) saturate(1.1);
+  color-scheme: dark;
+}
+
+@supports not (backdrop-filter: blur(1px)) {
+  :root,
+  :root[data-theme='light'],
+  :root[data-theme='dark'] {
+    --glass-bg: var(--glass-bg-strong);
+    --glass-blur: none;
+    --glass-blur-sm: none;
+  }
+}
+
+@media (max-width: 760px) {
+  :root {
+    --neu-shadow-raised: var(--neu-shadow-sm);
+    --glass-blur: var(--glass-blur-sm);
+  }
+}
+
+:root {
+  --font: 'Bricolage Grotesque', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --r: 12px;
+  --r-lg: 18px;
+  --r-full: 999px;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --space: 8px;
+  --card-pad: 18px;
+  --grid-min: 280px;
+  --grid-gap: 16px;
+}
+
+body.compact {
+  --space: 6px;
+  --card-pad: 13px;
+  --grid-min: 230px;
+  --grid-gap: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body.no-anim *,
+body.no-anim *::before,
+body.no-anim *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+}

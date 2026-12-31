@@ -1,0 +1,65 @@
+@use '@angular/material' as mat;
+
+html {
+  @include mat.theme((
+    color: (
+      theme-type: light,
+      primary: mat.$azure-palette,
+      tertiary: mat.$orange-palette,
+    ),
+    typography: (
+      plain-family: var(--font),
+      brand-family: var(--font),
+    ),
+    density: 0,
+  ));
+}
+
+// Map Material M3 system tokens to Cátedra design tokens
+:root {
+  --mat-sys-background: var(--bg);
+  --mat-sys-on-background: var(--ink);
+  --mat-sys-surface: var(--pn);
+  --mat-sys-surface-container: var(--pn);
+  --mat-sys-surface-container-low: var(--bg);
+  --mat-sys-surface-container-high: var(--gr);
+  --mat-sys-on-surface: var(--ink);
+  --mat-sys-on-surface-variant: var(--mu);
+  --mat-sys-primary: var(--ac);
+  --mat-sys-on-primary: #ffffff;
+  --mat-sys-secondary: var(--ac2);
+  --mat-sys-outline: var(--ln);
+  --mat-sys-outline-variant: var(--ln);
+  --mat-sys-error: var(--bad);
+  --mat-sys-corner-medium: var(--r);
+  --mat-sys-corner-large: var(--r-lg);
+  --mat-sys-corner-full: var(--r-full);
+}
+
+.mat-mdc-dialog-container .mdc-dialog__surface {
+  background: var(--glass-bg-strong) !important;
+  color: var(--ink) !important;
+  border: var(--glass-border);
+  border-radius: var(--r-lg) !important;
+  box-shadow: var(--shadow-lg) !important;
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+}
+
+.mat-mdc-menu-panel {
+  background: var(--glass-bg) !important;
+  color: var(--ink) !important;
+  border: var(--glass-border);
+  border-radius: var(--r) !important;
+  box-shadow: var(--shadow-lg) !important;
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+}
+
+@supports not (backdrop-filter: blur(1px)) {
+  .mat-mdc-dialog-container .mdc-dialog__surface,
+  .mat-mdc-menu-panel {
+    background: var(--glass-bg-strong) !important;
+    border: 1px solid var(--ln);
+  }
+}

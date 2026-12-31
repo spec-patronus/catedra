@@ -1,0 +1,1675 @@
+{
+  "meta": {
+    "documento": "Repertorio Institucional de Técnicas de Enseñanza-Aprendizaje y Actividades de Consolidación y Cierre del Aprendizaje (ULSA, 2026)",
+    "version": "V04",
+    "estado": "Borrador (aprobación pendiente según la ficha del documento)",
+    "generadoDesde": "PDF Repertorio V4, extracción automática; revisar antes de usar como fuente oficial",
+    "notaBloom": "La relación con Bloom es orientativa, no una correspondencia rígida (Repertorio, apartados 1 y 4)."
+  },
+  "reglasUso": {
+    "tecnicaPrincipal": "Se registran sus fases y, en cada fase, las acciones del docente y la participación activa de los estudiantes (formato 4.3).",
+    "tecnicaComplementariaInicio": "Solo nombre y descripción breve; no se transcriben las fases (Repertorio, apartado 6).",
+    "actividadCierre": "Se elige en el desplegable B del formato (4.4) y se describe brevemente."
+  },
+  "tecnicasComplementariasInicio": [
+    "Lluvia de ideas",
+    "Pregunta detonadora",
+    "Conversación guiada",
+    "Organizador gráfico breve",
+    "Análisis de una situación"
+  ],
+  "catalogoA": [
+    {
+      "codigo": "A01",
+      "nombre": "Estudio de Caso",
+      "pagina": 9,
+      "categoria": "Técnica de análisis de situaciones.",
+      "descripcionProposito": "Examina una situación real o simulada para identificar un problema, interpretar evidencias y fundamentar decisiones (Herreid, 2011). Su propósito es transferir conceptos a un contexto concreto y justificar una solución, recomendación o alternativa.",
+      "fuentes": [
+        "Herreid, 2011"
+      ],
+      "procesosCognitivos": "Analizar, aplicar y evaluar; crear cuando se solicitan alternativas o una mejora fundamentada.",
+      "condiciones": {
+        "organizacionGrupo": "Puede aplicarse con cua lquier tamaño de grupo. Inicie con análisis individual y continúe en equipos; en grupos grandes, organice subgrupos con responsabilidades claras y cierre con una síntesis plenaria.",
+        "tiempoModalidad": "Estime el tiempo según la complejidad y extensión del caso. Puede aplicarse en modalidad presencial o sincrónica si se garantiza el acceso al caso y el intercambio.",
+        "recursosEspacio": "Caso y datos pertinentes, preguntas guía y un espacio o entorno digital que permita analizar y discutir.",
+        "tipoActividad": "Análisis de situaciones y toma de decisiones fundamentadas."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Presentación del caso",
+          "accionDocente": "Delimita el propósito, entrega el caso y aclara datos, límites y producto esperado.",
+          "participacionEstudiantes": "Leen el caso, identifican datos relevantes y formulan preguntas."
+        },
+        {
+          "orden": 2,
+          "nombre": "Análisis",
+          "accionDocente": "Orienta la identificación del problema y pide distinguir hechos, supuestos y evidencias.",
+          "participacionEstudiantes": "Analizan individualmente o en equipos y comparan interpretaciones."
+        },
+        {
+          "orden": 3,
+          "nombre": "Propuesta",
+          "accionDocente": "Solicita alternativas justificadas con criterios explícitos.",
+          "participacionEstudiantes": "Valoran opciones y preparan una decisión o recomendación."
+        },
+        {
+          "orden": 4,
+          "nombre": "Discusión y síntesis",
+          "accionDocente": "Modera la puesta en común, contrasta argumentos y ofrece retroalimentación.",
+          "participacionEstudiantes": "Presentan su razonamiento, escuchan otras perspectivas y revisan conclusiones."
+        }
+      ],
+      "evidencias": {
+        "posible": "Análisis del caso, decisión o recomendación fundamentada y aportes a la discusión.",
+        "orientacionEvaluativa": "Valore la calidad del análisis, el uso de evidencia y la justificación de la decisión. Puede usar una rúbrica breve o preguntas de reflexión."
+      },
+      "adaptaciones": "Ajuste la complejidad y la cantidad de información al aprendizaje esperado; para grupos amplios, distribuya el análisis en subgrupos antes del plenario.",
+      "id": "A01",
+      "advertencias": []
+    },
+    {
+      "codigo": "A02",
+      "nombre": "Aprendizaje Basado en Problemas",
+      "pagina": 10,
+      "categoria": "Metodología activa.",
+      "descripcionProposito": "Organiza el aprendizaje alrededor de un problema complejo que impulsa la indagación, el estudio autodirigido y la aplicación de conocimientos con mediación docente (Barrows, 1986; Hmelo-Silver, 2004). Su propósito es que los estudiantes construyan y argumenten soluciones mientras desarrollan conocimientos disciplinares y estrategias de resolución.",
+      "fuentes": [
+        "Barrows, 1986; Hmelo-Silver, 2004"
+      ],
+      "procesosCognitivos": "Comprender, aplicar, analizar, evaluar y crear soluciones. El nivel depende de la complejidad del problema y del producto solicitado.",
+      "condiciones": {
+        "organizacionGrupo": "Puede aplicarse con cualquier tamaño de grupo. Organice equipos para investigar y proponer soluciones; en grupos grandes, distribuya responsabilidades y establezca momentos breves de seguimiento y puesta en común.",
+        "tiempoModalidad": "Reserve tiempo suficiente para indagar; puede desarrollarse en varias sesiones cuando la búsqueda de información lo requiera.",
+        "recursosEspacio": "Problema contextualizado, fuentes pertinentes, guía de indagación y espacio para documentar el proceso.",
+        "tipoActividad": "Indagación y resolución de problemas complejos."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Presentación del problema",
+          "accionDocente": "Plantea una situación auténtica, el objetivo y las condiciones del trabajo sin anticipar la solución.",
+          "participacionEstudiantes": "Interpretan el problema, identifican lo que saben y expresan dudas."
+        },
+        {
+          "orden": 2,
+          "nombre": "Definición de necesidades",
+          "accionDocente": "Facilita preguntas de indagación y acuerda qué información deben buscar.",
+          "participacionEstudiantes": "Formulan hipótesis y distribuyen preguntas o temas por investigar."
+        },
+        {
+          "orden": 3,
+          "nombre": "Indagación y análisis",
+          "accionDocente": "Acompaña la búsqueda, verifica fuentes y ayuda a relacionar datos con conceptos.",
+          "participacionEstudiantes": "Investigan, contrastan información y revisan sus hipótesis."
+        },
+        {
+          "orden": 4,
+          "nombre": "Solución y comunicación",
+          "accionDocente": "Solicita una solución argumentada y organiza su presentación.",
+          "participacionEstudiantes": "Integran aprendizajes, proponen una respuesta y justifican su decisión."
+        },
+        {
+          "orden": 5,
+          "nombre": "Reflexión y retroalimentación",
+          "accionDocente": "Valora el proceso y los resultados con criterios conocidos.",
+          "participacionEstudiantes": "Autoevalúan su contribución, explican qué aprendieron y qué revisarían."
+        }
+      ],
+      "evidencias": {
+        "posible": "Análisis del problema, registro de fuentes, solución propuesta y explicación del razonamiento.",
+        "orientacionEvaluativa": "Evalúe el razonamiento, la pertinencia de las fuentes, la solución y la colaboración; no valore solo la respuesta final."
+      },
+      "adaptaciones": "Ajuste los apoyos de indagación a la experiencia del grupo y mantenga visibles los criterios de solución y colaboración.",
+      "id": "A02",
+      "advertencias": []
+    },
+    {
+      "codigo": "A03",
+      "nombre": "Aprendizaje Basado en Proyectos",
+      "pagina": 11,
+      "categoria": "Metodología activa.",
+      "descripcionProposito": "Articula durante un periodo tareas de investigación, diseño y producción en torno a una pregunta o desafío que culmina en un producto comunicable (Krajcik & Blumenfeld, 2006). Su propósito es integrar saberes y demostrar su aplicación mediante la creación, prueba y mejora de una solución o artefacto.",
+      "fuentes": [
+        "Krajcik & Blumenfeld, 2006"
+      ],
+      "procesosCognitivos": "Aplicar, analizar, evaluar y crear, especialmente cuando el proyecto exige diseñar, construir, probar o mejorar un producto.",
+      "condiciones": {
+        "organizacionGrupo": "Puede aplicarse con cualquier tamaño de grupo. Trabaje con equipos y funciones definidas, hitos y productos verificables; en grupos grandes, forme equipos de proyecto y programe revisiones de avance.",
+        "tiempoModalidad": "Planifique varios hitos y sesiones según el alcance del producto; combine el trabajo de clase con avances autónomos cuando proceda.",
+        "recursosEspacio": "Pregunta o desafío, cronograma, criterios, recursos y espacio físico o digital adecuado al producto.",
+        "tipoActividad": "Diseño, construcción, prueba, mejora y comunicación de un producto o solución."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Desafío y propósito",
+          "accionDocente": "Presenta una pregunta guía, el producto esperado, criterios y restricciones.",
+          "participacionEstudiantes": "Comprenden el desafío, conectan saberes previos y aclaran criterios."
+        },
+        {
+          "orden": 2,
+          "nombre": "Planificación",
+          "accionDocente": "Guía la definición de tareas, roles, etapas y calendario.",
+          "participacionEstudiantes": "Distribuyen responsabilidades y elaboran un plan de trabajo."
+        },
+        {
+          "orden": 3,
+          "nombre": "Investigación y diseño",
+          "accionDocente": "Proporciona fuentes, asesoría y puntos de control.",
+          "participacionEstudiantes": "Investigan, proponen diseños y fundamentan sus decisiones."
+        },
+        {
+          "orden": 4,
+          "nombre": "Desarrollo y revisión",
+          "accionDocente": "Observa avances, formula preguntas y facilita pruebas y retroalimentación.",
+          "participacionEstudiantes": "Construyen, prueban, documentan y mejoran el producto."
+        },
+        {
+          "orden": 5,
+          "nombre": "Presentación y reflexión",
+          "accionDocente": "Organiza la presentación y valora el proceso y el producto con la rúbrica.",
+          "participacionEstudiantes": "Presentan el proyecto, responden preguntas y reflexionan sobre el aprendizaje."
+        }
+      ],
+      "evidencias": {
+        "posible": "Producto o prototipo, registro de hitos y explicación individual del aprendizaje.",
+        "orientacionEvaluativa": "Use rúbrica, hitos de avance y auto/coevaluación. Distinga calidad del producto, proceso y comprensión individual."
+      },
+      "adaptaciones": "Establezca hitos verificables y combine la valoración del producto con evidencia de comprensión individual.",
+      "id": "A03",
+      "advertencias": []
+    },
+    {
+      "codigo": "A04",
+      "nombre": "Aprendizaje-Servicio",
+      "pagina": 12,
+      "categoria": "Metodología activa de vinculación curricular y comunitaria.",
+      "descripcionProposito": "Integra aprendizajes curriculares con un servicio planificado que responde a una necesidad de la comunidad y se acompaña de reflexión sobre la experiencia (Eyler & Giles, 1999). Su propósito es aplicar conocimientos con responsabilidad social y valorar la relación entre el aprendizaje, el servicio y sus efectos.",
+      "fuentes": [
+        "Eyler & Giles, 1999"
+      ],
+      "procesosCognitivos": "Aplicar, analizar, evaluar y crear acciones pertinentes; también puede movilizar reflexión ética y responsabilidad profesional.",
+      "condiciones": {
+        "organizacionGrupo": "Se recomienda trabajar con grupos pequeños (1–15) o medianos (16–25); los grupos grandes (26 o más) requieren subgrupos. Distribuya tareas y responsabilidades, y verifique que entidad, comunidad, tiempo, logística y supervisión permitan realizar el servicio de forma segura.",
+        "tiempoModalidad": "Distribuya preparación, servicio y reflexión en los momentos necesarios; ajuste el calendario a la actividad comunitaria.",
+        "recursosEspacio": "Necesidad comunitaria identificada, acuerdos y permisos, recursos, medidas de seguridad y guía de reflexión.",
+        "tipoActividad": "Aprendizaje curricular vinculado con un servicio planificado."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Identificación de la necesidad",
+          "accionDocente": "Orienta el análisis de una necesidad y su relación con los resultados de aprendizaje.",
+          "participacionEstudiantes": "Dialogan con actores pertinentes y delimitan el problema."
+        },
+        {
+          "orden": 2,
+          "nombre": "Diseño del servicio",
+          "accionDocente": "Define criterios, alcance, seguridad y acuerdos de colaboración.",
+          "participacionEstudiantes": "Diseñan una acción viable y asignan responsabilidades."
+        },
+        {
+          "orden": 3,
+          "nombre": "Implementación",
+          "accionDocente": "Acompaña la ejecución y verifica que se respeten acuerdos y objetivos.",
+          "participacionEstudiantes": "Desarrollan el servicio, registran resultados y responden a ajustes."
+        },
+        {
+          "orden": 4,
+          "nombre": "Reflexión y valoración",
+          "accionDocente": "Facilita el análisis de resultados y la conexión con conceptos del curso.",
+          "participacionEstudiantes": "Interpretan la experiencia, valoran su aporte y proponen mejoras."
+        },
+        {
+          "orden": 5,
+          "nombre": "Comunicación",
+          "accionDocente": "Orienta la presentación de evidencias y aprendizajes.",
+          "participacionEstudiantes": "Comunican resultados a la comunidad y al curso."
+        }
+      ],
+      "evidencias": {
+        "posible": "Evidencia del servicio, relación con el aprendizaje curricular y reflexión sobre la experiencia.",
+        "orientacionEvaluativa": "Valore tanto el aprendizaje curricular como la pertinencia y calidad del servicio. Incluya reflexión individual y evidencia del proceso."
+      },
+      "adaptaciones": "Compruebe pertinencia curricular, consentimiento, viabilidad y seguridad; incorpore reflexión sobre la relación entre servicio y aprendizaje.",
+      "id": "A04",
+      "advertencias": []
+    },
+    {
+      "codigo": "A05",
+      "nombre": "Aprendizaje Cooperativo",
+      "pagina": 13,
+      "categoria": "Estrategia de organización cooperativa.",
+      "descripcionProposito": "Organiza equipos con una meta común, interdependencia positiva, responsabilidad individual e interacción orientada al aprendizaje (Johnson et al., 1998). Su propósito es que cada integrante contribuya al producto colectivo y alcance comprensión demostrable del contenido y de su propio aporte.",
+      "fuentes": [
+        "Johnson et al., 1998"
+      ],
+      "procesosCognitivos": "Comprender, aplicar y analizar; puede incluir evaluación y creación según la tarea compartida.",
+      "condiciones": {
+        "organizacionGrupo": "Puede aplicarse con cua lquier cantidad de estudiantes. Forme equipos de 3 a 5 integrantes con roles y responsabilidad individual; en grupos amplios, mantenga visibles las metas y evidencias de cada equipo.",
+        "tiempoModalidad": "Ajuste la duración a la tarea y reserve tiempo para comunicar o contrastar el producto.",
+        "recursosEspacio": "Consigna (instrucción o pregunta que indica qué debe hacer o responder el estudiante), roles, recursos compartidos y espacio para interacción entre equipos.",
+        "tipoActividad": "Trabajo cooperativo, discusión o resolución compartida de una tarea."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Orientación y agrupamiento",
+          "accionDocente": "Explica tarea, criterios, tiempo y roles; forma equipos equilibrados.",
+          "participacionEstudiantes": "Se organizan, comprueban la consigna y asumen responsabilidades."
+        },
+        {
+          "orden": 2,
+          "nombre": "Trabajo cooperativo",
+          "accionDocente": "Monitorea el avance, formula preguntas y brinda apoyo sin resolver la tarea.",
+          "participacionEstudiantes": "Intercambian ideas, elaboran el producto y se aseguran de que todos comprendan."
+        },
+        {
+          "orden": 3,
+          "nombre": "Puesta en común",
+          "accionDocente": "Solicita productos o reportes y facilita la comparación entre equipos.",
+          "participacionEstudiantes": "Comparten resultados y responden a preguntas del grupo."
+        },
+        {
+          "orden": 4,
+          "nombre": "Síntesis y evaluación",
+          "accionDocente": "Integra hallazgos y guía la reflexión sobre el trabajo en equipo.",
+          "participacionEstudiantes": "Identifican aprendizajes, aportes individuales y ajustes para futuras tareas."
+        }
+      ],
+      "evidencias": {
+        "posible": "Producto del equipo y comprobación individual breve de comprensión y participación.",
+        "orientacionEvaluativa": "Combine evidencia grupal con una comprobación individual breve para verificar comprensión y participación."
+      },
+      "adaptaciones": "Haga explícitas las metas compartidas, distribuya responsabilidades y verifique la comprensión individual.",
+      "id": "A05",
+      "advertencias": []
+    },
+    {
+      "codigo": "A06",
+      "nombre": "Corrillos",
+      "pagina": 14,
+      "categoria": "Técnica de discusión breve en subgrupos.",
+      "descripcionProposito": "Divide temporalmente al grupo en subgrupos pequeños que analizan una consigna, un texto o un problema y luego comunican sus resultados en plenario (McKeachie & Svinicki, 2014). Su propósito es ampliar la participación y obtener, en poco tiempo, ideas, decisiones o síntesis que puedan compararse colectivamente.",
+      "fuentes": [
+        "McKeachie & Svinicki, 2014"
+      ],
+      "procesosCognitivos": "Comprender, aplicar y analizar; puede incluir evaluación si se comparan alternativas o evidencias.",
+      "condiciones": {
+        "organizacionGrupo": "Puede aplicarse con cua lquier cantidad de estudiantes; cada corrillo suele integrarse con 5 o 6 participantes. Asigne una tarea común o diferenciada, roles breves y una persona portavoz; cierre con informe de cada corrillo y síntesis plenaria.",
+        "tiempoModalidad": "Use un bloque breve de discusión y reserve tiempo suficiente para los informes y la síntesis plenaria.",
+        "recursosEspacio": "Consigna o texto informativo, materiales para registrar acuerdos y espacio que permita formar subgrupos.",
+        "tipoActividad": "Discusión rápida en subgrupos para resolver una tarea, tomar decisiones o elaborar una síntesis."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Preparación",
+          "accionDocente": "Comunica objetivos y consigna; organiza corrillos, distribuye materiales y asigna roles cuando se necesiten.",
+          "participacionEstudiantes": "Se integran, comprueban la consigna y aclaran dudas antes de iniciar."
+        },
+        {
+          "orden": 2,
+          "nombre": "Estudio en equipo",
+          "accionDocente": "Controla tiempo y avance, observa la participación y asesora cuando hace falta.",
+          "participacionEstudiantes": "Analizan el material, intercambian ideas y elaboran el resultado asignado."
+        },
+        {
+          "orden": 3,
+          "nombre": "Presentación en plenario",
+          "accionDocente": "Organiza turnos, modera los informes y registra los hallazgos relevantes.",
+          "participacionEstudiantes": "La persona portavoz presenta el resultado; los demás corrillos escuchan y contrastan."
+        },
+        {
+          "orden": 4,
+          "nombre": "Conclusión",
+          "accionDocente": "Solicita una síntesis, compara resultados y ofrece retroalimentación.",
+          "participacionEstudiantes": "Relacionan los aportes y formulan conclusiones o acuerdos."
+        }
+      ],
+      "evidencias": {
+        "posible": "Síntesis, respuesta o decisión de cada corrillo y aportes a la comparación plenaria",
+        "orientacionEvaluativa": "Valore pertinencia de los aportes, uso del material y cumplimiento de la tarea; no atribuya el producto grupal como evidencia individual única."
+      },
+      "adaptaciones": "Delimite la tarea y el tiempo; si los corrillos reciben consignas distintas, prepare una pregunta común para articular resultados.",
+      "id": "A06",
+      "advertencias": []
+    },
+    {
+      "codigo": "A07",
+      "nombre": "Discusión Guiada",
+      "pagina": 15,
+      "categoria": "Técnica de diálogo académico mediado.",
+      "descripcionProposito": "Organiza el intercambio de ideas entre estudiantes a partir de una pregunta o tema, con mediación docente, reglas de participación y argumentos sustentados (Brookfield & Preskill, 2005). Su propósito es que los estudiantes contrasten interpretaciones, examinen supuestos y elaboren conclusiones compartidas sin convertir el diálogo en una confrontación competitiva.",
+      "fuentes": [
+        "Brookfield & Preskill, 2005"
+      ],
+      "procesosCognitivos": "Comprender, analizar y evaluar ideas; puede conducir a síntesis, acuerdos o nuevas preguntas.",
+      "condiciones": {
+        "organizacionGrupo": "Puede aplicarse con cualquier cantidad de estudiantes. Con grupos pequeños, dialogue en plenario; con grupos medianos o grandes, inicie en parejas o subgrupos y continúe con turnos en plenario.",
+        "tiempoModalidad": "Ajuste la duración al número de participantes y profundidad del tema; reserve tiempo para síntesis.",
+        "recursosEspacio": "Pregunta focal, normas de diálogo y fuentes, datos o conceptos objeto de discusión.",
+        "tipoActividad": "Diálogo entre estudiantes para interpretar y contrastar perspectivas con mediación del docente."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Preparación",
+          "accionDocente": "Formula una pregunta abierta, comparte insumos y acuerda normas de escucha y participación.",
+          "participacionEstudiantes": "Revisan los insumos y preparan una idea o pregunta sustentada."
+        },
+        {
+          "orden": 2,
+          "nombre": "Intercambio",
+          "accionDocente": "Distribuye la palabra, solicita razones y conecta aportes.",
+          "participacionEstudiantes": "Exponen argumentos, formulan preguntas y escuchan activamente."
+        },
+        {
+          "orden": 3,
+          "nombre": "Contraste",
+          "accionDocente": "Invita a comparar perspectivas y examinar supuestos con respeto.",
+          "participacionEstudiantes": "Relacionan ideas, reconocen coincidencias y fundamentan desacuerdos."
+        },
+        {
+          "orden": 4,
+          "nombre": "Cierre",
+          "accionDocente": "Sintetiza aprendizajes y aclara asuntos pendientes.",
+          "participacionEstudiantes": "Formulan conclusiones o preguntas para continuar el estudio."
+        }
+      ],
+      "evidencias": {
+        "posible": "Argumentos, preguntas y síntesis que reflejen los acuerdos y perspectivas contrastadas",
+        "orientacionEvaluativa": "Observe la calidad de los argumentos, el uso de evidencia y la escucha; puede usar una lista de cotejo breve."
+      },
+      "adaptaciones": "Mantenga una pregunta focal y normas de participación; en grupos amplios, recoja aportes por subgrupos antes del plenario.",
+      "id": "A07",
+      "advertencias": []
+    },
+    {
+      "codigo": "A08",
+      "nombre": "Conversatorio",
+      "pagina": 16,
+      "categoria": "Técnica de diálogo con panel de especialistas.",
+      "descripcionProposito": "Convoca a una o varias personas expertas para dialogar sobre un tema ante una audiencia, con la conducción de un moderador que promueve el intercambio y las preguntas (Leh & Melincavage, 2012). Su propósito es acercar perspectivas especializadas al grupo, relacionarlas con los contenidos del curso y favorecer preguntas informadas del estudiantado.",
+      "fuentes": [
+        "Leh & Melincavage, 2012"
+      ],
+      "procesosCognitivos": "Comprender, analizar y evaluar perspectivas expertas; formular preguntas y síntesis fundamentadas.",
+      "condiciones": {
+        "organizacionGrupo": "Puede organizarse con cualquier cantidad de estudiantes si el espacio y la moderación permiten escuchar e intervenir. Ubique a las personas expertas y al moderador en un panel visible; organice turnos de preguntas de la audiencia y apoyos de audio cuando hagan falta.",
+        "tiempoModalidad": "Acuerde con anticipación la duración del diálogo, las intervenciones y el periodo de preguntas.",
+        "recursosEspacio": "Tema delimitado, especialistas invitados, preguntas guía, moderador y espacio con condiciones de audición y visibilidad.",
+        "tipoActividad": "Diálogo moderado entre personas expertas ante una audiencia que escucha y formula preguntas."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Preparación del conversatorio",
+          "accionDocente": "Delimita el tema y propósito, acuerda participantes, preguntas, tiempos y función de moderación.",
+          "participacionEstudiantes": "Revisan el tema y preparan preguntas a partir de los contenidos del curso."
+        },
+        {
+          "orden": 2,
+          "nombre": "Diálogo entre especialistas",
+          "accionDocente": "Presenta a participantes y modera el intercambio para profundizar y relacionar perspectivas.",
+          "participacionEstudiantes": "Escuchan, registran ideas y reconocen acuerdos o diferencias."
+        },
+        {
+          "orden": 3,
+          "nombre": "Preguntas de la audiencia",
+          "accionDocente": "Distribuye turnos y solicita preguntas claras vinculadas con el tema.",
+          "participacionEstudiantes": "Formulan preguntas, solicitan aclaraciones y conectan respuestas con lo estudiado."
+        },
+        {
+          "orden": 4,
+          "nombre": "Síntesis",
+          "accionDocente": "Recupera ideas centrales y las vincula con los aprendizajes previstos.",
+          "participacionEstudiantes": "Elaboran una síntesis o plantean preguntas para profundizar."
+        }
+      ],
+      "evidencias": {
+        "posible": "Preguntas preparadas, notas de ideas clave y síntesis de perspectivas o respuestas.",
+        "orientacionEvaluativa": "Valore la pertinencia de las preguntas y la síntesis del contenido; no confunda la exposición de especialistas con evidencia de aprendizaje estudiantil."
+      },
+      "adaptaciones": "Cuando no haya especialistas invitados, no denomine conversatorio a una discusión guiada entre estudiantes; use la ficha A07.",
+      "id": "A08",
+      "advertencias": []
+    },
+    {
+      "codigo": "A09",
+      "nombre": "Debate Académico",
+      "pagina": 17,
+      "categoria": "Técnica de argumentación oral regulada.",
+      "descripcionProposito": "Organiza la defensa y refutación de posturas ante una proposición delimitada, con turnos, reglas y uso de evidencias (Kennedy, 2007). Su propósito es desarrollar argumentación crítica y examinar la solidez de las ideas mediante razones y contraargumentos, no por popularidad.",
+      "fuentes": [
+        "Kennedy, 2007"
+      ],
+      "procesosCognitivos": "Analizar, evaluar, argumentar y responder a contraargumentos con evidencias.",
+      "condiciones": {
+        "organizacionGrupo": "Puede aplicarse con cua lquier cantidad de estudiantes. Distribuya posturas, roles y tiempos; en grupos grandes, organice equipos y vocerías, e incluya una tarea de análisis para quienes no intervienen oralmente.",
+        "tiempoModalidad": "Considere preparación, debate y síntesis; ajuste los turnos al número de equipos.",
+        "recursosEspacio": "Proposición delimitada, fuentes contrastables, reglas, tiempos y espacio o herramienta para ordenar las intervenciones.",
+        "tipoActividad": "Argumentación oral y evaluación crítica de posiciones contrapuestas."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Proposición y criterios",
+          "accionDocente": "Presenta la moción, define reglas, tiempos y criterios de argumentación.",
+          "participacionEstudiantes": "Comprenden la proposición y acuerdan responsabilidades."
+        },
+        {
+          "orden": 2,
+          "nombre": "Preparación",
+          "accionDocente": "Facilita fuentes y orienta la construcción de argumentos y refutaciones.",
+          "participacionEstudiantes": "Investigan, seleccionan evidencias y organizan sus argumentos."
+        },
+        {
+          "orden": 3,
+          "nombre": "Debate",
+          "accionDocente": "Modera turnos y tiempos y vela por el respeto académico.",
+          "participacionEstudiantes": "Presentan argumentos, responden objeciones y escuchan la postura contraria."
+        },
+        {
+          "orden": 4,
+          "nombre": "Síntesis crítica",
+          "accionDocente": "Guía una valoración basada en criterios, no en votación de popularidad.",
+          "participacionEstudiantes": "Identifican argumentos sólidos, límites y aprendizajes."
+        }
+      ],
+      "evidencias": {
+        "posible": "Argumentos sustentados, uso de evidencia, respuesta a objeciones y síntesis crítica.",
+        "orientacionEvaluativa": "Use una rúbrica con criterios de evidencia, razonamiento, respuesta a objeciones y comunicación respetuosa."
+      },
+      "adaptaciones": "Delimite la proposición y asegure acceso a fuentes; asigne una función analítica a todos los estudiantes.",
+      "id": "A09",
+      "advertencias": []
+    },
+    {
+      "codigo": "A10",
+      "nombre": "Exposición Dialogada y Preguntas de Verificación",
+      "pagina": 18,
+      "categoria": "Técnica expositiva interactiva.",
+      "descripcionProposito": "Presenta contenidos en segmentos breves que alternan explicación docente con preguntas, respuestas y tareas de comprobación (Chi & Wylie, 2014; Rosenshine, 2012). Su propósito es organizar la comprensión progresiva, detectar dudas y ajustar la enseñanza antes de avanzar a contenidos o aplicaciones de mayor complejidad.",
+      "fuentes": [
+        "Chi & Wylie, 2014; Rosenshine, 2012"
+      ],
+      "procesosCognitivos": "Recordar, comprender y aplicar; preguntas de mayor complejidad permiten analizar y evaluar.",
+      "condiciones": {
+        "organizacionGrupo": "Puede aplicarse con cualquier cantidad de estudiantes. Intercale explicaciones con respuestas individuales, simultáneas o por parejas; en grupos amplios, recoja respuestas de todos y no solo de voluntarios.",
+        "tiempoModalidad": "Organice la exposición por segmentos breves y reserve pausas para verificar comprensión y responder dudas.",
+        "recursosEspacio": "Presentación, pizarra o apoyos visuales y preguntas de comprobación alineadas con el objetivo.",
+        "tipoActividad": "Explicación de contenidos con interacción y verificación formativa."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Propósito y activación",
+          "accionDocente": "Relaciona el tema con aprendizajes previos y comunica el objetivo.",
+          "participacionEstudiantes": "Recuperan ideas previas y expresan expectativas o dudas."
+        },
+        {
+          "orden": 2,
+          "nombre": "Exposición por segmentos",
+          "accionDocente": "Explica una idea a la vez, presenta ejemplos y plantea preguntas de verificación.",
+          "participacionEstudiantes": "Responden, toman notas selectivas y formulan preguntas."
+        },
+        {
+          "orden": 3,
+          "nombre": "Aplicación breve",
+          "accionDocente": "Presenta una pregunta, ejercicio o decisión para usar lo explicado.",
+          "participacionEstudiantes": "Resuelven la tarea y comparan respuestas cuando corresponde."
+        },
+        {
+          "orden": 4,
+          "nombre": "Síntesis",
+          "accionDocente": "Aclara errores frecuentes y conecta las ideas esenciales.",
+          "participacionEstudiantes": "Explican la idea central y señalan dudas pendientes."
+        }
+      ],
+      "evidencias": {
+        "posible": "Respuestas a preguntas de verificación y resolución de una tarea breve de aplicación.",
+        "orientacionEvaluativa": "Recoja respuestas de todo el grupo y ajuste la explicación según las evidencias de comprensión."
+      },
+      "adaptaciones": "Evite segmentos extensos; incluya preguntas que requieran explicar o aplicar, además de recordar información.",
+      "id": "A10",
+      "advertencias": []
+    },
+    {
+      "codigo": "A11",
+      "nombre": "Instrucción entre Pares",
+      "pagina": 19,
+      "categoria": "Técnica de aprendizaje entre pares.",
+      "descripcionProposito": "Propone una pregunta conceptual individual, seguida de discusión entre pares y una nueva respuesta, que el docente utiliza para orientar la explicación (Mazur, 1997). Su propósito es hacer visible el razonamiento, promover la explicación entre estudiantes y corregir concepciones a partir de las respuestas obtenidas.",
+      "fuentes": [
+        "Mazur, 1997"
+      ],
+      "procesosCognitivos": "Comprender y aplicar conceptos; analizar explicaciones y justificar o revisar una respuesta.",
+      "condiciones": {
+        "organizacionGrupo": "Puede aplicarse con cu alquier cantidad de estudiantes. Solicite primero respuestas individuales y luego intercambio por parejas; en grupos grandes, recoja respuestas simultáneas con tarjetas, sondeo o formulario.",
+        "tiempoModalidad": "Incluya tiempo para responder individualmente, discutir y volver a responder.",
+        "recursosEspacio": "Pregunta conceptual, tarjetas o sondeo digital y medio para registrar respuestas iniciales y finales.",
+        "tipoActividad": "Razonamiento conceptual y revisión de respuestas mediante intercambio entre pares."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Pregunta conceptual",
+          "accionDocente": "Presenta una pregunta desafiante y define el tiempo para responder.",
+          "participacionEstudiantes": "Responden individualmente y registran su elección."
+        },
+        {
+          "orden": 2,
+          "nombre": "Discusión entre pares",
+          "accionDocente": "Solicita comparar razonamientos sin revelar inmediatamente la respuesta.",
+          "participacionEstudiantes": "Explican sus respuestas, escuchan y revisan su razonamiento."
+        },
+        {
+          "orden": 3,
+          "nombre": "Nueva respuesta",
+          "accionDocente": "Recoge las respuestas revisadas y examina patrones de comprensión.",
+          "participacionEstudiantes": "Vuelven a responder y justifican la elección."
+        },
+        {
+          "orden": 4,
+          "nombre": "Explicación y cierre",
+          "accionDocente": "Aclara el concepto a partir de las respuestas obtenidas.",
+          "participacionEstudiantes": "Contrastan la explicación con su razonamiento inicial."
+        }
+      ],
+      "evidencias": {
+        "posible": "Respuestas iniciales y finales, cambios de razonamiento y justificación conceptual.",
+        "orientacionEvaluativa": "Diseñe una pregunta que evalúe comprensión conceptual, no solo memoria literal; use los cambios de respuesta como evidencia formativa."
+      },
+      "adaptaciones": "No revele la respuesta antes de la discusión y garantice que cada estudiante responda individualmente.",
+      "id": "A11",
+      "advertencias": []
+    },
+    {
+      "codigo": "A12",
+      "nombre": "Indagación Guiada",
+      "pagina": 20,
+      "categoria": "Estrategia de enseñanza por indagación.",
+      "descripcionProposito": "Guía una secuencia de preguntas, búsqueda y análisis de evidencias para construir explicaciones o conclusiones, con apoyos docentes ajustados (Pedaste et al., 2015). Su propósito es que los estudiantes investiguen una cuestión delimitada y fundamenten sus conclusiones en datos, observaciones o fuentes pertinentes.",
+      "fuentes": [
+        "Pedaste et al., 2015"
+      ],
+      "procesosCognitivos": "Comprender, aplicar, analizar y evaluar; puede implicar creación de hipótesis o explicaciones.",
+      "condiciones": {
+        "organizacionGrupo": "Puede aplicarse con cua lquier cantidad de estudiantes. Combine exploración individual y por equipos según la pregunta y los recursos; en grupos amplios, distribuya datos o fuentes por subgrupos y programe seguimientos.",
+        "tiempoModalidad": "Reserve tiempo para explorar e interpretar evidencias; distribuya la secuencia en más de una sesión si la indagación lo exige.",
+        "recursosEspacio": "Pregunta delimitada, datos, materiales o fuentes, guía de registro y criterios para sustentar conclusiones.",
+        "tipoActividad": "Exploración, interpretación de evidencias y construcción de explicaciones."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Pregunta de indagación",
+          "accionDocente": "Plantea una cuestión delimitada y criterios para una respuesta válida.",
+          "participacionEstudiantes": "Interpretan la pregunta y anticipan posibles explicaciones."
+        },
+        {
+          "orden": 2,
+          "nombre": "Exploración de evidencias",
+          "accionDocente": "Facilita datos, materiales o fuentes y modela cómo examinarlos.",
+          "participacionEstudiantes": "Observan, comparan y registran información relevante."
+        },
+        {
+          "orden": 3,
+          "nombre": "Interpretación",
+          "accionDocente": "Formula preguntas que conectan las evidencias con conceptos.",
+          "participacionEstudiantes": "Analizan patrones y construyen una explicación provisional."
+        },
+        {
+          "orden": 4,
+          "nombre": "Comunicación y revisión",
+          "accionDocente": "Solicita justificar la conclusión y ofrece retroalimentación.",
+          "participacionEstudiantes": "Presentan su explicación, responden preguntas y la revisan."
+        }
+      ],
+      "evidencias": {
+        "posible": "Registro de observaciones o datos y explicación construida con evidencias.",
+        "orientacionEvaluativa": "Valore el uso de evidencia y la calidad de la explicación; evite preguntas cuya respuesta ya se haya proporcionado."
+      },
+      "adaptaciones": "Aumente o reduzca los apoyos según la experiencia del grupo y solicite que toda conclusión se sustente en evidencias.",
+      "id": "A12",
+      "advertencias": []
+    },
+    {
+      "codigo": "A13",
+      "nombre": "La Demostración",
+      "pagina": 21,
+      "categoria": "Técnica de modelado y práctica guiada.",
+      "descripcionProposito": "Modela de forma visible un procedimiento, operación o proceso y continúa con práctica supervisada y verificación del desempeño (Rosenshine, 2012). Su propósito es que los estudiantes comprendan los pasos críticos y ejecuten el procedimiento con seguridad y precisión antes de aplicarlo con mayor autonomía.",
+      "fuentes": [
+        "Rosenshine, 2012"
+      ],
+      "procesosCognitivos": "Comprender y aplicar; puede incluir análisis de errores y evaluación del procedimiento.",
+      "condiciones": {
+        "organizacionGrupo": "Para una demostración con un único equipo, se recomienda un máximo de 25 estudiantes cuando la visibilidad y la práctica directa lo requieran. Organice subgrupos o turnos solo si equipos, tiempo, espacio, supervisión y medidas de seguridad permiten que todos observen y practiquen.",
+        "tiempoModalidad": "Prevea tiempo para modelado, práctica guiada y verificación; no omita las medidas de seguridad.",
+        "recursosEspacio": "Equipo, materiales, procedimiento, guía paso a paso o carta tecnológica y protección cuando corresponda.",
+        "tipoActividad": "Modelado de procedimientos, operaciones técnicas o experimentales."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Preparación",
+          "accionDocente": "Explica propósito, criterios, riesgos y materiales; organiza la visibilidad y prepara el equipo.",
+          "participacionEstudiantes": "Preparan recursos, revisan la guía y anticipan pasos o riesgos."
+        },
+        {
+          "orden": 2,
+          "nombre": "Modelado",
+          "accionDocente": "Ejecuta lentamente, verbaliza decisiones y destaca puntos críticos.",
+          "participacionEstudiantes": "Observan con una pauta y registran pasos o preguntas."
+        },
+        {
+          "orden": 3,
+          "nombre": "Práctica guiada",
+          "accionDocente": "Invita a ejecutar por etapas y corrige de forma oportuna.",
+          "participacionEstudiantes": "Practican el procedimiento y explican sus decisiones."
+        },
+        {
+          "orden": 4,
+          "nombre": "Verificación",
+          "accionDocente": "Comprueba el desempeño con criterios y ofrece retroalimentación.",
+          "participacionEstudiantes": "Realizan el procedimiento o explican cómo lo ejecutarían de forma autónoma."
+        }
+      ],
+      "evidencias": {
+        "posible": "Ejecución observada del procedimiento y cumplimiento de los pasos críticos.",
+        "orientacionEvaluativa": "Use una lista de cotejo para pasos críticos y seguridad; la observación docente no sustituye la práctica estudiantil."
+      },
+      "adaptaciones": "Compruebe visibilidad, acceso al equipo y seguridad; amplíe grupos solo con estaciones y supervisión suficientes.",
+      "id": "A13",
+      "advertencias": []
+    },
+    {
+      "codigo": "A14",
+      "nombre": "Laboratorio",
+      "pagina": 22,
+      "categoria": "Técnica de experimentación y análisis de evidencias.",
+      "descripcionProposito": "Organiza una actividad experimental con una pregunta, una guía de trabajo, un procedimiento seguro, registro de datos e interpretación de resultados (Hofstein & Lunetta, 2004). Su propósito es contrastar explicaciones o relaciones mediante observaciones y mediciones, y comunicar los resultados en un reporte de laboratorio o formato equivalente.",
+      "fuentes": [
+        "Hofstein & Lunetta, 2004"
+      ],
+      "procesosCognitivos": "Aplicar, analizar y evaluar; puede incluir formular hipótesis, interpretar datos y crear explicaciones.",
+      "condiciones": {
+        "organizacionGrupo": "El número de estudiant es depende del aforo seguro, puestos y equipos disponibles; cualquier ampliación exige estaciones y supervisión suficientes. Organice equipos pequeños con roles rotativos para operación, registro y seguridad; utilice una guía de laboratorio preparada antes de la sesión.",
+        "tiempoModalidad": "Distribuya tiempo para preparación, experimentación, registro, análisis y elaboración o inicio del reporte.",
+        "recursosEspacio": "Guía de laboratorio, pregunta experimental, protocolo, equipos, materiales, instrumentos de registro y protección requerida.",
+        "tipoActividad": "Experimentación, medición, análisis de datos y comunicación de resultados."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Guía y preparación",
+          "accionDocente": "Entrega la guía, explica pregunta, objetivos, procedimiento, criterios y medidas de seguridad.",
+          "participacionEstudiantes": "Revisan la guía, anticipan el procedimiento y aclaran dudas antes de manipular equipos."
+        },
+        {
+          "orden": 2,
+          "nombre": "Experimentación y registro",
+          "accionDocente": "Supervisa el cumplimiento del protocolo y orienta la observación y medición.",
+          "participacionEstudiantes": "Ejecutan el procedimiento, realizan mediciones y registran datos y observaciones."
+        },
+        {
+          "orden": 3,
+          "nombre": "Análisis de resultados",
+          "accionDocente": "Orienta el procesamiento de datos y solicita relacionarlos con conceptos o hipótesis.",
+          "participacionEstudiantes": "Organizan datos, interpretan resultados y reconocen posibles fuentes de error."
+        },
+        {
+          "orden": 4,
+          "nombre": "Reporte de laboratorio",
+          "accionDocente": "Proporciona criterios para documentar procedimiento, resultados, análisis y conclusiones.",
+          "participacionEstudiantes": "Elaboran el reporte individual o grupal y sustentan sus conclusiones con datos."
+        },
+        {
+          "orden": 5,
+          "nombre": "Discusión y transferencia",
+          "accionDocente": "Facilita la comparación de resultados y conecta los hallazgos con el aprendizaje.",
+          "participacionEstudiantes": "Comunican hallazgos, identifican límites y explican qué aplicarían en una nueva situación."
+        }
+      ],
+      "evidencias": {
+        "posible": "Guía completada, registros de datos, desempeño seguro y reporte de laboratorio o formato equivalente.",
+        "orientacionEvaluativa": "Valore el seguimiento del protocolo, la calidad de los registros, la interpretación de datos y las conclusiones; explicite criterios antes de iniciar."
+      },
+      "adaptaciones": "Verifique funcionamiento de equipos, insumos, accesibilidad y seguridad; ajuste la cantidad de participantes a la capacidad real del laboratorio.",
+      "id": "A14",
+      "advertencias": []
+    },
+    {
+      "codigo": "A15",
+      "nombre": "Taller",
+      "pagina": 23,
+      "categoria": "Técnica de aplicación práctica y producción técnica.",
+      "descripcionProposito": "Organiza una experiencia de formación técnica en la que los estudiantes aplican conocimientos y destrezas mediante tareas prácticas de diseño, construcción, instalación, reparación o mejora (Maurice-Takerei & Anderson, 2026). Su propósito es lograr un producto o proceso verificable, con criterios de calidad y una carta tecnológica, orden de trabajo u otra guía cuando la disciplina lo requiera.",
+      "fuentes": [
+        "Maurice-Takerei & Anderson, 2026"
+      ],
+      "procesosCognitivos": "Aplicar, analizar, crear y evaluar la calidad funcional, técnica y segura de un producto o solución.",
+      "condiciones": {
+        "organizacionGrupo": "El número de estudiantes d epende de los puestos, herramientas y condiciones de seguridad; los grupos grandes requieren subgrupos o estaciones. Organice equipos por estaciones y asigne roles de operación, control de calidad y seguridad; use una carta tecnológica o guía de proceso pertinente.",
+        "tiempoModalidad": "Planifique preparación, ejecución, verificación y cierre; ajuste el producto a los recursos y al tiempo disponibles.",
+        "recursosEspacio": "Carta tecnológica, herramientas, materiales, equipos, EPP.",
+        "tipoActividad": "Diseño, fabricación, montaje, instalación, reparación o mejora de un producto o proceso técnico."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Consigna y especificaciones",
+          "accionDocente": "Presenta producto, requerimientos, criterios, materiales y medidas de seguridad.",
+          "participacionEstudiantes": "Interpretan las especificaciones, identifican recursos y plantean preguntas."
+        },
+        {
+          "orden": 2,
+          "nombre": "Planificación del trabajo",
+          "accionDocente": "Orienta la secuencia de operaciones y verifica la carta tecnológica o guía de proceso.",
+          "participacionEstudiantes": "Distribuyen roles, preparan materiales y acuerdan el orden de ejecución."
+        },
+        {
+          "orden": 3,
+          "nombre": "Ejecución técnica",
+          "accionDocente": "Supervisa operaciones críticas, promueve participación activa y brinda apoyo sin sustituir la práctica.",
+          "participacionEstudiantes": "Diseñan, construyen, montan o instalan de acuerdo con la secuencia acordada."
+        },
+        {
+          "orden": 4,
+          "nombre": "Control y ajuste",
+          "accionDocente": "Verifica funcionamiento y criterios de calidad; orienta correcciones.",
+          "participacionEstudiantes": "Prueban el producto, detectan desviaciones y realizan ajustes seguros."
+        },
+        {
+          "orden": 5,
+          "nombre": "Entrega y reflexión",
+          "accionDocente": "Solicita la presentación del resultado y guía la reflexión sobre decisiones y proceso.",
+          "participacionEstudiantes": "Presentan el producto y explican procedimiento, dificultades y mejoras posibles."
+        }
+      ],
+      "evidencias": {
+        "posible": "Producto o instalación, registro de operaciones, verificaciones de funcionamiento y explicación de decisiones técnicas.",
+        "orientacionEvaluativa": "Valore proceso, seguridad, ajuste a especificaciones, funcionamiento y argumentación de mejoras."
+      },
+      "adaptaciones": "Adapte las operaciones a los recursos y experiencia del grupo; la carta tecnológica es pertinente cuando la secuencia técnica exige pasos, S parámetros o controles precisos.",
+      "id": "A15",
+      "advertencias": []
+    },
+    {
+      "codigo": "A16",
+      "nombre": "Lectura Dirigida",
+      "pagina": 24,
+      "categoria": "Técnica de lectura con guía y tareas delimitadas.",
+      "descripcionProposito": "Orienta la lectura individual o por equipos de una información previamente seleccionada mediante una guía con objetivos, preguntas y tareas de análisis (van Lacum et al., 2014; Lee et al., 2023). Su propósito es ayudar a localizar información relevante, comprender textos de la disciplina y producir respuestas o síntesis vinculadas con el aprendizaje previsto.",
+      "fuentes": [
+        "van Lacum et al., 2014; Lee et al., 2023"
+      ],
+      "procesosCognitivos": "Recordar, comprender y analizar; puede incluir evaluación cuando se valoran argumentos o evidencias del texto.",
+      "condiciones": {
+        "organizacionGrupo": "Puede aplicarse con cua lquier cantidad de estudiantes. Indique si la lectura y guía se trabajan individualmente, en parejas o en equipos; en grupos amplios, recoja respuestas mediante una pauta común.",
+        "tiempoModalidad": "Seleccione fragmentos que puedan leerse y resolverse dentro del tiempo disponible; asegure acceso previo al texto.",
+        "recursosEspacio": "Texto pertinente, guía de trabajo, preguntas y apoyos para vocabulario, anotación o búsqueda de datos.",
+        "tipoActividad": "Lectura enfocada en localizar, interpretar y sintetizar información de textos académicos, técnicos o normativos."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Orientaciones",
+          "accionDocente": "Presenta propósito, objetivos y guía; explica tareas, forma de trabajo y tiempo.",
+          "participacionEstudiantes": "Revisan la guía, anticipan qué información buscarán y plantean dudas."
+        },
+        {
+          "orden": 2,
+          "nombre": "Ejecución y asesoría",
+          "accionDocente": "Supervisa el trabajo, aclara dificultades y verifica comprensión sin resolver las tareas.",
+          "participacionEstudiantes": "Leen, anotan evidencias, responden preguntas y solicitan apoyo cuando lo necesitan."
+        },
+        {
+          "orden": 3,
+          "nombre": "Refuerzo o retroalimentación",
+          "accionDocente": "Revisa respuestas, ofrece recomendaciones y verifica los objetivos.",
+          "participacionEstudiantes": "Contrastan sus respuestas con el texto, corrigen y sintetizan lo comprendido."
+        }
+      ],
+      "evidencias": {
+        "posible": "Guía resuelta, anotaciones, respuestas con evidencia textual y síntesis.",
+        "orientacionEvaluativa": "Valore comprensión, selección de información y justificación textual; distinga evidencia del texto de opinión personal."
+      },
+      "adaptaciones": "Ajuste extensión, vocabulario y número de preguntas; proporcione apoyos de acceso sin sustituir el análisis que corresponde al estudiante.",
+      "id": "A16",
+      "advertencias": []
+    },
+    {
+      "codigo": "A17",
+      "nombre": "Lectura Comentada",
+      "pagina": 25,
+      "categoria": "Técnica de análisis compartido de textos.",
+      "descripcionProposito": "Conduce la lectura de un texto mediante comentarios, preguntas y aclaraciones moderados por el docente, de modo que el grupo construya una interpretación común (Lee et al., 2023; Brookfield & Preskill, 2005). Su propósito es identificar ideas centrales, relacionar evidencias textuales y conceptos, y elaborar conclusiones colectivas.",
+      "fuentes": [
+        "Lee et al., 2023; Brookfield & Preskill, 2005"
+      ],
+      "procesosCognitivos": "Comprender, analizar y evaluar interpretaciones con apoyo de evidencias textuales.",
+      "condiciones": {
+        "organizacionGrupo": "Puede aplicarse con cu alquier cantidad de estudiantes. Combine lectura individual con intercambio en parejas o equipos; en grupos amplios, distribuya fragmentos o roles y cierre con síntesis común.",
+        "tiempoModalidad": "Elija un fragmento que permita lectura, análisis y conclusiones dentro del tiempo disponible.",
+        "recursosEspacio": "Texto de interés, proyección o copias accesibles, preguntas de lectura y pizarra o soporte para registrar ideas.",
+        "tipoActividad": "Lectura mediada y diálogo sobre ideas, evidencias y significados del texto."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Preparación de la lectura",
+          "accionDocente": "Presenta objetivos, orientaciones, material y relación del texto con el tema.",
+          "participacionEstudiantes": "Exploran el texto y reconocen su estructura o vocabulario clave."
+        },
+        {
+          "orden": 2,
+          "nombre": "Lectura y análisis",
+          "accionDocente": "Dirige y modera la lectura, pregunta por ideas principales y aclara dudas pertinentes.",
+          "participacionEstudiantes": "Leen, comentan ideas, piden aclaraciones y responden a los aportes de sus compañeros."
+        },
+        {
+          "orden": 3,
+          "nombre": "Conclusiones",
+          "accionDocente": "Formula preguntas directas o abiertas, integra la síntesis y ofrece retroalimentación.",
+          "participacionEstudiantes": "Construyen una conclusión colectiva y registran una síntesis propia."
+        }
+      ],
+      "evidencias": {
+        "posible": "Comentarios fundamentados, anotaciones, preguntas y síntesis colectiva o individual.",
+        "orientacionEvaluativa": "Valore comprensión, pertinencia de los comentarios y uso de evidencia textual; no premie solo la cantidad de intervenciones."
+      },
+      "adaptaciones": "Seleccione textos pertinentes y legibles; establezca normas de escucha y ofrezca tiempo para lectura individual antes del diálogo.",
+      "id": "A17",
+      "advertencias": []
+    },
+    {
+      "codigo": "A18",
+      "nombre": "Foro de Análisis de Vídeo",
+      "pagina": 26,
+      "categoria": "Técnica de análisis audiovisual.",
+      "descripcionProposito": "Utiliza un video seleccionado con preguntas, pausas y diálogo posterior para analizar información audiovisual y relacionarla con conceptos del curso (Mayer, 2021). Su propósito es interpretar escenas o procesos con criterios definidos y formular conclusiones sustentadas en lo observado y en los contenidos.",
+      "fuentes": [
+        "Mayer, 2021"
+      ],
+      "procesosCognitivos": "Comprender, analizar y evaluar representaciones o procesos audiovisuales.",
+      "condiciones": {
+        "organizacionGrupo": "Puede aplicarse con cua lquier cantidad de estudiantes si todas las personas ven, escuchan y acceden al video. Combine observación individual con análisis en parejas o subgrupos; en grupos amplios, recoja conclusiones por equipo y cierre en plenaria.",
+        "tiempoModalidad": "Use un video breve y reserve pausas para análisis; compruebe antes el audio, subtítulos y conexión.",
+        "recursosEspacio": "Video accesible, dispositivo o plataforma de reproducción y preguntas o guía de observación.",
+        "tipoActividad": "Análisis audiovisual y conexión entre lo observado y los conceptos del curso."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Propósito de observación",
+          "accionDocente": "Explica qué observar y plantea preguntas antes de proyectar.",
+          "participacionEstudiantes": "Revisan las preguntas y preparan un registro."
+        },
+        {
+          "orden": 2,
+          "nombre": "Visualización",
+          "accionDocente": "Gestiona el video y realiza pausas cuando contribuyan al análisis.",
+          "participacionEstudiantes": "Observan, anotan evidencias y responden a consignas."
+        },
+        {
+          "orden": 3,
+          "nombre": "Análisis",
+          "accionDocente": "Organiza el intercambio y pide justificar interpretaciones.",
+          "participacionEstudiantes": "Comparan notas, interpretan escenas y relacionan conceptos."
+        },
+        {
+          "orden": 4,
+          "nombre": "Síntesis",
+          "accionDocente": "Aclara conceptos y solicita una conclusión breve.",
+          "participacionEstudiantes": "Comunican una conclusión sustentada en el video y el contenido."
+        }
+      ],
+      "evidencias": {
+        "posible": "Registro de observación y conclusión que conecte el video con los conceptos.",
+        "orientacionEvaluativa": "Evalúe análisis y conexión conceptual, no la reproducción de la trama; ofrezca una alternativa accesible cuando sea necesario."
+      },
+      "adaptaciones": "Compruebe subtítulos, audio y conexión; delimite preguntas de observación y análisis antes de proyectar.",
+      "id": "A18",
+      "advertencias": []
+    },
+    {
+      "codigo": "A19",
+      "nombre": "Visita de Campo",
+      "pagina": 27,
+      "categoria": "Estrategia de aprendizaje experiencial situado.",
+      "descripcionProposito": "Integra observación y análisis en un entorno relacionado con la asignatura, con preparación y reflexión posterior (Kolb, 1984). Su propósito es interpretar fenómenos en contexto y relacionar registros de campo con conceptos, procedimientos o problemas disciplinares.",
+      "fuentes": [
+        "Kolb, 1984"
+      ],
+      "procesosCognitivos": "Aplicar, analizar y evaluar fenómenos en contexto; formular propuestas a partir de observaciones.",
+      "condiciones": {
+        "organizacionGrupo": "Se recomienda trabajar c on grupos pequeños (1–15) o medianos (16–25); el grupo grande debe ajustarse al aforo y la logística del sitio. Organice subgrupos con responsables y recorridos definidos; verifique permisos, seguridad, transporte y supervisión.",
+        "tiempoModalidad": "Considere coordinación y logística; una visita virtual o un caso documentado puede sustituir el traslado si no es viable.",
+        "recursosEspacio": "Permisos y coordinación, guía de observación, recursos de acceso y medidas de seguridad.",
+        "tipoActividad": "Observación situada y análisis de fenómenos en un entorno real o documentado."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Preparación",
+          "accionDocente": "Define propósito, lugar, guía, roles, permisos y medidas de seguridad.",
+          "participacionEstudiantes": "Revisan objetivos, preguntas y normas de la visita."
+        },
+        {
+          "orden": 2,
+          "nombre": "Observación",
+          "accionDocente": "Orienta el registro de evidencias y gestiona el recorrido.",
+          "participacionEstudiantes": "Observan, registran datos y formulan preguntas pertinentes."
+        },
+        {
+          "orden": 3,
+          "nombre": "Análisis posterior",
+          "accionDocente": "Facilita la comparación entre observaciones y conceptos.",
+          "participacionEstudiantes": "Organizan registros y elaboran interpretaciones."
+        },
+        {
+          "orden": 4,
+          "nombre": "Comunicación",
+          "accionDocente": "Solicita conclusiones o informe breve con criterios claros.",
+          "participacionEstudiantes": "Presentan hallazgos, límites, aprendizajes e informe."
+        }
+      ],
+      "evidencias": {
+        "posible": "Guía de observación, o informe, hallazgos y explicación que relacione contexto y conceptos.",
+        "orientacionEvaluativa": "Valore la relación entre observación, concepto e interpretación mediante evidencias verificables."
+      },
+      "adaptaciones": "Gestione accesibilidad y seguridad; si la salida no es viable, use un recorrido virtual o caso documentado.",
+      "id": "A19",
+      "advertencias": []
+    },
+    {
+      "codigo": "A20",
+      "nombre": "Simulación",
+      "pagina": 28,
+      "categoria": "Técnica de representación controlada de sistemas o situaciones.",
+      "descripcionProposito": "Reproduce de forma controlada aspectos relevantes de un sistema, proceso o situación para que los estudiantes practiquen decisiones o procedimientos bajo condiciones definidas (Gaba, 2004). Su propósito es ensayar respuestas, observar consecuencias y analizar decisiones en un entorno de aprendizaje seguro, sin equiparar la simulación con el desempeño real.",
+      "fuentes": [
+        "Gaba, 2004"
+      ],
+      "procesosCognitivos": "Aplicar, analizar y evaluar decisiones y procedimientos; puede incluir creación de respuestas ante escenarios.",
+      "condiciones": {
+        "organizacionGrupo": "Se recomienda trabajar con grupos pequeños (1–15) o medianos (16–25); los grupos grandes requieren estaciones o turnos. Distribuya roles de actuación, observación y registro para que todos participen; reserve tiempo para el análisis posterior.",
+        "tiempoModalidad": "Planifique escenario, ejecución y debriefing (reflexión); no omita el tiempo de reflexión posterior.",
+        "recursosEspacio": "Escenario o modelo, reglas, roles, materiales, indicadores y pauta de observación o reflexión.",
+        "tipoActividad": "Práctica de decisiones o procedimientos en un entorno controlado que representa un sistema o situación."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Diseño del escenario",
+          "accionDocente": "Presenta situación, objetivos, recursos, reglas y criterios de desempeño.",
+          "participacionEstudiantes": "Revisan el escenario y acuerdan cómo participar o registrar resultados."
+        },
+        {
+          "orden": 2,
+          "nombre": "Ejecución",
+          "accionDocente": "Facilita la simulación y solo interrumpe por necesidad pedagógica o de seguridad.",
+          "participacionEstudiantes": "Operan el modelo o responden al escenario y registran resultados."
+        },
+        {
+          "orden": 3,
+          "nombre": "Pausa y análisis",
+          "accionDocente": "Detiene la actividad para examinar decisiones y consecuencias.",
+          "participacionEstudiantes": "Explican su razonamiento y consideran alternativas."
+        },
+        {
+          "orden": 4,
+          "nombre": "Repetición o transferencia",
+          "accionDocente": "Ajusta condiciones y solicita aplicar lo aprendido.",
+          "participacionEstudiantes": "Ensayan mejoras o transfieren criterios a otra situación."
+        },
+        {
+          "orden": 5,
+          "nombre": "Debriefing (Reflexión)",
+          "accionDocente": "Guía la reflexión sobre experiencia, evidencias, conceptos y límites del modelo.",
+          "participacionEstudiantes": "Identifican aprendizajes, límites de la simulación y próximos pasos."
+        }
+      ],
+      "evidencias": {
+        "posible": "Registro de decisiones, desempeño en el escenario y análisis posterior de resultados y alternativas.",
+        "orientacionEvaluativa": "Valore el razonamiento y las decisiones; no confunda la respuesta simulada con evidencia directa de competencia real."
+      },
+      "adaptaciones": "Cuide la seguridad psicológica, haga explícitos los límites del modelo y dedique tiempo suficiente al debriefing.",
+      "id": "A20",
+      "advertencias": []
+    },
+    {
+      "codigo": "A21",
+      "nombre": "Juego de Roles",
+      "pagina": 29,
+      "categoria": "Técnica de representación de perspectivas mediante roles.",
+      "descripcionProposito": "Asigna a los estudiantes papeles y propósitos dentro de una situación para que representen interacciones, decisiones o puntos de vista (Kaygısız & Akar, 2025). Su propósito es comprender perspectivas, ensayar comunicación o decisiones y reflexionar sobre sus efectos mediante un análisis posterior estructurado.",
+      "fuentes": [
+        "Kaygısız & Akar, 2025"
+      ],
+      "procesosCognitivos": "Comprender, aplicar, analizar y evaluar perspectivas, decisiones e interacciones.",
+      "condiciones": {
+        "organizacionGrupo": "Se recomienda trabajar con grupos pequeños (1–15) o medianos (16–25); grupos grandes requieren subgrupos y observadores con tareas definidas. Distribuya roles de actuación, observación y registro; rote responsabilidades para ofrecer participación activa y equitativa.",
+        "tiempoModalidad": "Incluya preparación, representación, retroalimentación y reflexión posterior.",
+        "recursosEspacio": "Situación o guion breve, tarjetas de rol, criterios de observación y preguntas para la reflexión.",
+        "tipoActividad": "Representación de una situación desde roles asignados y análisis de las perspectivas asumidas."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Situación y propósito",
+          "accionDocente": "Define objetivo, situación, roles, reglas y límites de la representación.",
+          "participacionEstudiantes": "Comprenden el contexto y preparan el papel asignado."
+        },
+        {
+          "orden": 2,
+          "nombre": "Preparación de roles",
+          "accionDocente": "Aclara expectativas, información disponible y criterios de observación.",
+          "participacionEstudiantes": "Revisan su rol y acuerdan cómo participar sin estereotipar a personas o grupos."
+        },
+        {
+          "orden": 3,
+          "nombre": "Representación",
+          "accionDocente": "Facilita la interacción y observa decisiones sin dirigir cada respuesta.",
+          "participacionEstudiantes": "Interpretan sus roles, interactúan y toman decisiones según la situación."
+        },
+        {
+          "orden": 4,
+          "nombre": "Análisis y retroalimentación",
+          "accionDocente": "Guía la revisión de decisiones, comunicación y efectos observados.",
+          "participacionEstudiantes": "Describen lo ocurrido, escuchan observaciones y proponen alternativas."
+        },
+        {
+          "orden": 5,
+          "nombre": "Transferencia",
+          "accionDocente": "Relaciona la experiencia con conceptos y situaciones profesionales o académicas.",
+          "participacionEstudiantes": "Explican qué criterios transferirían a otra situación."
+        }
+      ],
+      "evidencias": {
+        "posible": "Desempeño dentro del rol, decisiones, interacción y reflexión posterior sobre alternativas.",
+        "orientacionEvaluativa": "Valore pertinencia de decisiones, comunicación y reflexión, no la actuación teatral; comunique criterios antes de iniciar."
+      },
+      "adaptaciones": "Permita alternativas de participación para quien no desee representar un rol y garantice respeto y seguridad emocional.",
+      "id": "A21",
+      "advertencias": []
+    },
+    {
+      "codigo": "A22",
+      "nombre": "Aprendizaje Invertido",
+      "pagina": 30,
+      "categoria": "Enfoque de organización de la enseñanza, aprendizaje activo.",
+      "descripcionProposito": "Traslada una parte de la primera aproximación al contenido a materiales previos y reserva el tiempo de clase para aplicar, dialogar y recibir retroalimentación (Bergmann & Sams, 2012). Su propósito es aprovechar el encuentro para desarrollar actividades activas que respondan a las necesidades detectadas en la preparación previa.",
+      "fuentes": [
+        "Bergmann & Sams, 2012"
+      ],
+      "procesosCognitivos": "Recordar y comprender antes de la sesión; aplicar, analizar y crear durante las actividades con acompañamiento.",
+      "condiciones": {
+        "organizacionGrupo": "Puede aplicarse con cu alquier cantidad de estudiantes. La preparación previa suele ser individual; durante la sesión, organice parejas o equipos y asegure seguimiento y retroalimentación para todo el grupo.",
+        "tiempoModalidad": "Asigne una preparación breve y reserve el encuentro para aplicación, diálogo y retroalimentación.",
+        "recursosEspacio": "Material previo accesible, instrucciones claras y tarea inicial para comprobar la preparación.",
+        "tipoActividad": "Preparación previa y aplicación activa del aprendizaje durante el encuentro."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Preparación previa",
+          "accionDocente": "Comparte material breve, propósito y tarea de preparación.",
+          "participacionEstudiantes": "Revisan el material y registran dudas o respuestas."
+        },
+        {
+          "orden": 2,
+          "nombre": "Comprobación inicial",
+          "accionDocente": "Verifica comprensión y aclara conceptos indispensables.",
+          "participacionEstudiantes": "Responden una pregunta inicial y plantean dudas."
+        },
+        {
+          "orden": 3,
+          "nombre": "Aplicación en clase",
+          "accionDocente": "Propone problemas, análisis o práctica con acompañamiento.",
+          "participacionEstudiantes": "Aplican contenidos y colaboran para resolver la tarea."
+        },
+        {
+          "orden": 4,
+          "nombre": "Retroalimentación y síntesis",
+          "accionDocente": "Responde a dificultades observadas y consolida ideas clave.",
+          "participacionEstudiantes": "Revisan su trabajo y explican qué cambió en su comprensión."
+        }
+      ],
+      "evidencias": {
+        "posible": "Evidencia de preparación previa y producto, solución o discusión desarrollada en clase.",
+        "orientacionEvaluativa": "Use la preparación previa para orientar la sesión; no reduzca el enfoque a compartir videos o lecturas sin una tarea asociada."
+      },
+      "adaptaciones": "Ofrezca alternativas accesibles para el material previo y prevea una vía de recuperación si algún estudiante no pudo consultarlo.",
+      "id": "A22",
+      "advertencias": []
+    },
+    {
+      "codigo": "A23",
+      "nombre": "Gamificación de una Secuencia",
+      "pagina": 31,
+      "categoria": "Estrategia de diseño motivacional.",
+      "descripcionProposito": "Incorpora de manera intencional retos, reglas, progreso y retroalimentación propios del diseño de juegos en una actividad de aprendizaje (Deterding et al., 2011). Su propósito es sostener la participación y orientar la práctica hacia objetivos curriculares explícitos, sin sustituir el aprendizaje por puntos o recompensas.",
+      "fuentes": [
+        "Deterding et al., 2011"
+      ],
+      "procesosCognitivos": "El proceso depende del reto: puede movilizar recuerdo, comprensión, aplicación, análisis, evaluación o creación.",
+      "condiciones": {
+        "organizacionGrupo": "Puede aplicarse con c ualquier cantidad de estudiantes. Defina retos individuales o por equipos; en grupos amplios, distribuya roles rotativos y oportunidades equitativas de participación.",
+        "tiempoModalidad": "Organice retos graduados con tiempos y retroalimentación; ajuste la secuencia al tiempo de la sesión.",
+        "recursosEspacio": "Objetivo curricular, reglas, retos, indicadores de progreso y recursos que faciliten retroalimentación.",
+        "tipoActividad": "Práctica o resolución de desafíos con elementos de diseño de juegos."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Objetivo y reglas",
+          "accionDocente": "Define objetivo curricular, reto, reglas y criterios de avance.",
+          "participacionEstudiantes": "Comprenden la meta, las reglas y las formas de participación."
+        },
+        {
+          "orden": 2,
+          "nombre": "Desafíos",
+          "accionDocente": "Presenta tareas graduadas y ofrece retroalimentación formativa.",
+          "participacionEstudiantes": "Resuelven retos, toman decisiones y revisan errores."
+        },
+        {
+          "orden": 3,
+          "nombre": "Progreso",
+          "accionDocente": "Hace visibles avances y facilita apoyos, no solo recompensas.",
+          "participacionEstudiantes": "Usan la retroalimentación para mejorar el desempeño."
+        },
+        {
+          "orden": 4,
+          "nombre": "Cierre reflexivo",
+          "accionDocente": "Conecta la experiencia lúdica con el aprendizaje previsto.",
+          "participacionEstudiantes": "Explican estrategias, aprendizajes y aspectos por mejorar."
+        }
+      ],
+      "evidencias": {
+        "posible": "Desempeño en los retos y explicación de las estrategias utilizadas.",
+        "orientacionEvaluativa": "Valore desempeño y razonamiento con criterios curriculares; evite la competencia pública que exponga o excluya."
+      },
+      "adaptaciones": "Priorice aprendizaje y retroalimentación; asegure que las reglas no penalicen condiciones ajenas al objetivo.",
+      "id": "A23",
+      "advertencias": []
+    },
+    {
+      "codigo": "A24",
+      "nombre": "Lluvia de Ideas",
+      "pagina": 32,
+      "categoria": "Técnica de generación divergente de ideas.",
+      "descripcionProposito": "Genera un conjunto amplio de ideas ante una pregunta o problema delimitado y pospone su valoración para evitar el descarte prematuro (Osborn, 1953). Su propósito es ampliar opciones iniciales que luego puedan organizarse, analizarse y seleccionarse mediante criterios explícitos.",
+      "fuentes": [
+        "Osborn, 1953"
+      ],
+      "procesosCognitivos": "Crear alternativas; analizar, agrupar y evaluar las ideas en una fase posterior.",
+      "condiciones": {
+        "organizacionGrupo": "Puede aplicarse con cua lquier cantidad de estudiantes. Combine generación individual con intercambio en equipos; en grupos amplios, trabaje en subgrupos paralelos y reúna las propuestas para revisarlas.",
+        "tiempoModalidad": "Separe el tiempo de generación de ideas del tiempo de agrupación y valoración.",
+        "recursosEspacio": "Pregunta concreta, pizarra, tarjetas o mural y medio visible para registrar todas las propuestas.",
+        "tipoActividad": "Generación divergente de alternativas para abordar una pregunta o problema."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Introducción",
+          "accionDocente": "",
+          "participacionEstudiantes": ""
+        },
+        {
+          "orden": 2,
+          "nombre": "Generación de ideas",
+          "accionDocente": "",
+          "participacionEstudiantes": ""
+        },
+        {
+          "orden": 3,
+          "nombre": "Aclaración y agrupación",
+          "accionDocente": "",
+          "participacionEstudiantes": ""
+        },
+        {
+          "orden": 4,
+          "nombre": "Análisis y selección",
+          "accionDocente": "",
+          "participacionEstudiantes": ""
+        }
+      ],
+      "evidencias": {
+        "posible": "Registro de ideas, agrupaciones y alternativas priorizadas con criterios.",
+        "orientacionEvaluativa": "Valore pertinencia y justificación de la selección; la cantidad de ideas no sustituye su análisis."
+      },
+      "adaptaciones": "Separe claramente generación y evaluación; utilice escritura individual inicial si unas pocas voces tienden a dominar.",
+      "id": "A24",
+      "advertencias": [
+        "En el PDF V4 (p. 27) las acciones de las 4 fases repiten literalmente las de A23 (Gamificación). Los nombres de fase son correctos; las acciones se dejaron vacías para redactarlas o confirmarlas con la institución."
+      ]
+    },
+    {
+      "codigo": "A25",
+      "nombre": "SCAMPER",
+      "pagina": 33,
+      "categoria": "Técnica de transformación de ideas y productos.",
+      "descripcionProposito": "Guía la modificación de una idea, producto o proceso mediante preguntas asociadas con sustituir, combinar, adaptar, modificar, proponer otros usos, eliminar y reorganizar (Eberle, 1972). Su propósito es producir variantes creativas y valorar cuáles responden mejor al problema, los criterios y las restricciones disponibles.",
+      "fuentes": [
+        "Eberle, 1972"
+      ],
+      "procesosCognitivos": "Crear variaciones, analizar consecuencias y evaluar su viabilidad y pertinencia.",
+      "condiciones": {
+        "organizacionGrupo": "Puede aplicarse con cua lquier cantidad de estudiantes. Trabaje primero con ideas individuales y luego en parejas o equipos; en grupos amplios, distribuya letras o preguntas SCAMPER entre subgrupos.",
+        "tiempoModalidad": "Reserve tiempo para analizar el producto inicial, generar variantes y seleccionar o desarrollar una propuesta.",
+        "recursosEspacio": "Producto, proceso o idea existente, preguntas SCAMPER, criterios de selección y soportes para registrar alternativas.",
+        "tipoActividad": "Transformación sistemática de una idea, producto o proceso mediante preguntas generadoras."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Selección del foco",
+          "accionDocente": "Delimita el producto, idea o proceso que se modificará y los criterios del reto.",
+          "participacionEstudiantes": "Identifican características del foco y precisan qué desean mejorar."
+        },
+        {
+          "orden": 2,
+          "nombre": "Preguntas SCAMPER",
+          "accionDocente": "Presenta preguntas y modela cómo aplicar una o varias letras.",
+          "participacionEstudiantes": "Generan variantes respondiendo a las preguntas seleccionadas."
+        },
+        {
+          "orden": 3,
+          "nombre": "Organización de alternativas",
+          "accionDocente": "Agrupa opciones y solicita relacionarlas con el problema y las restricciones.",
+          "participacionEstudiantes": "Comparan propuestas, combinan ideas y explican sus efectos posibles."
+        },
+        {
+          "orden": 4,
+          "nombre": "Selección y desarrollo",
+          "accionDocente": "Guía la priorización y propone probar, explicar o prototipar la alternativa.",
+          "participacionEstudiantes": "Seleccionan una propuesta y justifican cómo desarrollarla o verificarla."
+        }
+      ],
+      "evidencias": {
+        "posible": "Registro de variantes y propuesta seleccionada con criterios de pertinencia y viabilidad.",
+        "orientacionEvaluativa": "Valore la relación entre pregunta, modificación y problema; no evalúe solo la novedad aparente."
+      },
+      "adaptaciones": "No es necesario usar todas las preguntas; seleccione las que aporten al contenido y al reto. mo que corresponde a Substitute (sustituir), Combine (combinar), Adapt dificar), Put to other uses (proponer otros usos), Eliminate (eliminar) y .",
+      "id": "A25",
+      "advertencias": []
+    },
+    {
+      "codigo": "A26",
+      "nombre": "Organizadores Gráficos",
+      "pagina": 34,
+      "categoria": "Herramienta de organización y representación del aprendizaje.",
+      "descripcionProposito": "Representa visualmente conceptos, datos y relaciones mediante mapas, matrices, diagramas u otros formatos elegidos según el contenido (Novak & Cañas, 2008). Su propósito es hacer visibles la estructura y las conexiones del conocimiento para apoyar la comprensión, el análisis o la síntesis, no reemplazar por sí solo una técnica de enseñanza.",
+      "fuentes": [
+        "Novak & Cañas, 2008"
+      ],
+      "procesosCognitivos": "Comprender, organizar, analizar y sintetizar; el nivel depende de las relaciones que se solicita construir.",
+      "condiciones": {
+        "organizacionGrupo": "Puede aplicarse con c ualquier cantidad de estudiantes. Defina si la elaboración será individual, en parejas o en equipos; en grupos amplios, solicite que cada estudiante explique las relaciones representadas.",
+        "tiempoModalidad": "Ajuste el tiempo a la cantidad de conceptos, datos y relaciones que se espera representar.",
+        "recursosEspacio": "Plantilla o herramienta, fuentes de contenido y criterios de precisión conceptual y legibilidad.",
+        "tipoActividad": "Representación, organización, comparación y síntesis visual de información."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Consigna y criterios",
+          "accionDocente": "Define pregunta focal, contenido y tipo de organizador esperado.",
+          "participacionEstudiantes": "Identifican conceptos o datos y revisan los criterios."
+        },
+        {
+          "orden": 2,
+          "nombre": "Construcción",
+          "accionDocente": "Modela un ejemplo parcial si hace falta y acompaña la organización de relaciones.",
+          "participacionEstudiantes": "Jerarquizan conceptos, establecen vínculos y elaboran el organizador."
+        },
+        {
+          "orden": 3,
+          "nombre": "Explicación",
+          "accionDocente": "Solicita justificar las relaciones y decisiones de organización.",
+          "participacionEstudiantes": "Presentan el organizador y explican sus conexiones."
+        },
+        {
+          "orden": 4,
+          "nombre": "Revisión",
+          "accionDocente": "Ofrece retroalimentación sobre precisión y coherencia.",
+          "participacionEstudiantes": "Corrigen y entregan una versión mejorada."
+        }
+      ],
+      "evidencias": {
+        "posible": "Organizador gráfico y explicación de la exactitud y las relaciones representadas.",
+        "orientacionEvaluativa": "Evalúe exactitud conceptual, relaciones y legibilidad; no centre la valoración en el diseño gráfico."
+      },
+      "adaptaciones": "Elija el formato que corresponda al aprendizaje: jerarquía, comparación, secuencia, causalidad o síntesis.",
+      "id": "A26",
+      "advertencias": [
+        "En el PDF V4 las fases aparecen numeradas 5 a 8; se normalizaron a 1 a 4."
+      ]
+    },
+    {
+      "codigo": "A27",
+      "nombre": "Resolución de Ejercicios y Problemas",
+      "pagina": 35,
+      "categoria": "Técnica de práctica y resolución disciplinar.",
+      "descripcionProposito": "Propone tareas en las que los estudiantes seleccionan procedimientos, desarrollan una solución y explican sus decisiones disciplinares (Rosenshine, 2012; Prince, 2004). Su propósito es consolidar la aplicación y el razonamiento, verificar resultados y transferir procedimientos a situaciones nuevas.",
+      "fuentes": [
+        "Rosenshine, 2012; Prince, 2004"
+      ],
+      "procesosCognitivos": "Aplicar procedimientos, analizar información y evaluar resultados; problemas abiertos pueden requerir crear estrategias.",
+      "condiciones": {
+        "organizacionGrupo": "Puede aplicarse con cu alquier cantidad de estudiantes. Alterne modelado docente con resolución individual o colaborativa; en grupos amplios, organice subgrupos para contrastar procedimientos e incluya comprobaciones individuales.",
+        "tiempoModalidad": "Gradúe la práctica y reserve tiempo para problemas de transferencia; ajuste dificultad a saberes previos y tiempo disponible.",
+        "recursosEspacio": "Ejemplos resueltos, ejercicios o problemas y herramientas disciplinares necesarias.",
+        "tipoActividad": "Práctica de procedimientos y resolución razonada de tareas disciplinares."
+      },
+      "fases": [
+        {
+          "orden": 1,
+          "nombre": "Presentación de la tarea",
+          "accionDocente": "Aclara datos, propósito, condiciones y criterios de respuesta.",
+          "participacionEstudiantes": "Interpretan la tarea e identifican qué información necesitan."
+        },
+        {
+          "orden": 2,
+          "nombre": "Modelado o estrategia",
+          "accionDocente": "Modela un ejemplo o solicita planificar el procedimiento.",
+          "participacionEstudiantes": "Siguen el razonamiento, comparan estrategias y plantean preguntas."
+        },
+        {
+          "orden": 3,
+          "nombre": "Resolución",
+          "accionDocente": "Acompaña sin anticipar la solución y detecta errores frecuentes.",
+          "participacionEstudiantes": "Resuelven individualmente o en equipo y justifican los pasos."
+        },
+        {
+          "orden": 4,
+          "nombre": "Verificación y transferencia",
+          "accionDocente": "Pide comprobar el resultado y aplicar el método en una variación.",
+          "participacionEstudiantes": "Verifican, corrigen y explican qué procedimiento usarían en otro caso."
+        }
+      ],
+      "evidencias": {
+        "posible": "Procedimiento de resolución, justificación de pasos y verificación del resultado.",
+        "orientacionEvaluativa": "Valore proceso, justificación y comprobación, además del resultado final."
+      },
+      "adaptaciones": "Gradúe dificultad, retire apoyos de forma progresiva y diferencie esta técnica de la práctica de ejecución propia del taller o del laboratorio.",
+      "id": "A27",
+      "advertencias": []
+    }
+  ],
+  "catalogoB": [
+    {
+      "id": "B01",
+      "codigo": "B01",
+      "nombre": "Ticket de salida 3-2-1",
+      "descripcion": "Rutina breve de salida organizada en tres consignas: registrar tres aprendizajes, dos aspectos relevantes y una pregunta o duda sobre la sesión.",
+      "bloomOrientativo": "Recordar y comprender; analizar si la consigna pide relacionar ideas o justificar una duda.",
+      "propositoCierre": "Recuperar y sintetizar los aprendizajes de la sesión e identificar dudas que convenga aclarar o retomar (Angelo & Cross, 1993).",
+      "fuentes": [
+        "Angelo & Cross, 1993"
+      ],
+      "rolDocente": "Presenta las tres consignas, indica el tiempo disponible y recoge las respuestas para revisarlas.",
+      "rolEstudiantes": "Responden individualmente: anotan tres aprendizajes, dos aspectos relevantes y una pregunta o duda.",
+      "tiempo": {
+        "minutos": "3-5",
+        "detalle": "3-5 minutos; respuesta individual; tarjeta, hoja breve o formulario digital. Aplicable presencialmente o en línea con un medio accesible."
+      },
+      "evidenciaRetroalimentacion": "El ticket permite reconocer qué se comprendió y qué requiere aclaración. Revise las respuestas y retome las dudas prioritarias en la sesión siguiente o en la retroalimentación.",
+      "adaptaciones": "Vincule las consignas con el objetivo de aprendizaje de la semana y permita respuestas concisas, impresas o digitales."
+    },
+    {
+      "id": "B02",
+      "codigo": "B02",
+      "nombre": "Síntesis interactiva",
+      "descripcion": "Actividad colaborativa en la que se organizan las ideas centrales de la sesión y se hacen visibles sus relaciones mediante una explicación, un esquema o una lista conectada.",
+      "bloomOrientativo": "Comprender y analizar; crear si se elabora una representación original de las relaciones.",
+      "propositoCierre": "Organizar las ideas principales y explicar las relaciones entre los contenidos mediante una síntesis colaborativa (Bonwell & Eison, 1991).",
+      "fuentes": [
+        "Bonwell & Eison, 1991"
+      ],
+      "rolDocente": "Delimita el contenido que se sintetizará, indica el producto esperado y pide explicar cómo se relacionan las ideas.",
+      "rolEstudiantes": "En parejas o equipos, construyen y comunican una explicación, esquema o lista de ideas conectadas.",
+      "tiempo": {
+        "minutos": "5-8",
+        "detalle": "5-8 minutos; parejas o equipos; pizarra, papel o documento compartido, según la modalidad."
+      },
+      "evidenciaRetroalimentacion": "La síntesis y su explicación muestran la precisión de las ideas y sus conexiones. Aclare relaciones incompletas o confusas.",
+      "adaptaciones": "Reduzca el contenido a sintetizar y proporcione una estructura visual o un organizador cuando el grupo necesite apoyo."
+    },
+    {
+      "id": "B03",
+      "codigo": "B03",
+      "nombre": "Respuestas 5-3-2",
+      "descripcion": "Secuencia cooperativa que comienza con cinco ideas registradas individualmente, continúa con la selección grupal de tres ideas esenciales y termina con la formulación de dos conclusiones compartidas.",
+      "bloomOrientativo": "Recordar, analizar y evaluar; crear si las conclusiones proponen una interpretación o solución propia.",
+      "propositoCierre": "Articular la recuperación individual y la síntesis cooperativa para priorizar las ideas centrales y construir conclusiones compartidas (Johnson et al., 1998).",
+      "fuentes": [
+        "Johnson et al., 1998"
+      ],
+      "rolDocente": "Explica la secuencia 5-3-2, organiza los equipos, marca el paso del trabajo individual al grupal y solicita registrar las dos conclusiones.",
+      "rolEstudiantes": "Cada persona escribe cinco ideas; después, el equipo selecciona tres esenciales y redacta dos conclusiones comunes.",
+      "tiempo": {
+        "minutos": "5-8",
+        "detalle": "5-8 minutos; primero trabajo individual y luego en equipos; papel, pizarra o documento compartido."
+      },
+      "evidenciaRetroalimentacion": "Las dos conclusiones son la evidencia de síntesis. Revise si reflejan las ideas esenciales y aclare conceptos incompletos o desacuerdos relevantes.",
+      "adaptaciones": "Mantenga visibles los tres pasos y reserve un breve tiempo individual antes del consenso, para que cada estudiante aporte ideas propias."
+    },
+    {
+      "id": "B04",
+      "codigo": "B04",
+      "nombre": "¿Qué aprendí y qué me gustaría aprender?",
+      "descripcion": "Cierre escrito en dos partes: cada estudiante identifica un aprendizaje logrado y plantea una pregunta, aspecto por aclarar o tema que desea profundizar.",
+      "bloomOrientativo": "Recordar y comprender; evaluar si se compara lo aprendido con criterios o metas definidos.",
+      "propositoCierre": "Reconocer los aprendizajes logrados e identificar preguntas o aspectos por profundizar para orientar la continuidad del aprendizaje (Angelo & Cross, 1993; Flavell, 1979).",
+      "fuentes": [
+        "Angelo & Cross, 1993; Flavell, 1979"
+      ],
+      "rolDocente": "Formula las dos consignas y explica cómo las respuestas ayudarán a orientar la continuidad del aprendizaje.",
+      "rolEstudiantes": "Escriben qué aprendieron y qué les gustaría aprender, profundizar o aclarar.",
+      "tiempo": {
+        "minutos": "3-5",
+        "detalle": "3-5 minutos; respuesta individual; cuaderno, tarjeta o formulario digital."
+      },
+      "evidenciaRetroalimentacion": "Las respuestas permiten identificar aprendizajes reconocidos, intereses y dificultades recurrentes. Úselas para orientar la siguiente sesión o el autoestudio.",
+      "adaptaciones": "y Conserve las dos partes de la consigna y ofrezca inicios de frase o respuestas breves cuando se requiera apoyo."
+    },
+    {
+      "id": "B05",
+      "codigo": "B05",
+      "nombre": "Tormenta de nieve",
+      "descripcion": "El grupo responde por escrito y de forma anónima a una pregunta focal; después, algunas respuestas se leen y contrastan para reconocer coincidencias y dudas.",
+      "bloomOrientativo": "Comprender; analizar cuando se comparan y justifican coincidencias o diferencias entre respuestas.",
+      "propositoCierre": "Reconocer ideas compartidas y dudas del grupo mediante el contraste breve y anónimo de respuestas (Finley, 2014).",
+      "fuentes": [
+        "Finley, 2014"
+      ],
+      "rolDocente": "Plantea una pregunta concreta, recoge y mezcla las respuestas y comenta algunas sin revelar quién las escribió.",
+      "rolEstudiantes": "Escriben una respuesta breve, la entregan anónimamente y participan en el análisis de las respuestas seleccionadas.",
+      "tiempo": {
+        "minutos": "5-7",
+        "detalle": "5-7 minutos; grupo completo; papelitos o mural digital que preserve el anonimato."
+      },
+      "evidenciaRetroalimentacion": "Las respuestas seleccionadas muestran ideas compartidas y dudas. Aclare los conceptos que lo requieran y corrija posibles confusiones.",
+      "adaptaciones": "Proteja la identidad de quienes responden y vincule la pregunta con el objetivo de aprendizaje de la sesión."
+    },
+    {
+      "id": "B06",
+      "codigo": "B06",
+      "nombre": "Resumen de 20 palabras",
+      "descripcion": "Cada estudiante redacta una síntesis de hasta veinte palabras que comunique la idea central de lo aprendido en la sesión.",
+      "bloomOrientativo": "Comprender y analizar: sintetizar exige distinguir lo central y relacionarlo con detalles relevantes.",
+      "propositoCierre": "Sintetizar y comunicar con precisión la idea central del aprendizaje mediante una respuesta concisa (Finley, 2014).",
+      "fuentes": [
+        "Finley, 2014"
+      ],
+      "rolDocente": "Delimita el contenido que se resumirá y aclara que el límite de palabras ayuda a sintetizar, sin sacrificar la precisión.",
+      "rolEstudiantes": "Seleccionan la idea central y redactan individualmente un resumen de hasta veinte palabras.",
+      "tiempo": {
+        "minutos": "3-5",
+        "detalle": "3-5 minutos; respuesta individual; tarjeta, cuaderno o formulario digital."
+      },
+      "evidenciaRetroalimentacion": "El resumen permite valorar la selección de ideas y la precisión conceptual. Identifique formulaciones que necesiten aclaración o reformulación.",
+      "adaptaciones": "y Use las veinte palabras como referencia y mantenga el criterio principal: expresar lo esencial con claridad."
+    },
+    {
+      "id": "B07",
+      "codigo": "B07",
+      "nombre": "Paseo por la galería",
+      "descripcion": "Los estudiantes recorren o consultan una galería de productos, observan el trabajo de sus compañeros con criterios definidos y registran una sugerencia de mejora.",
+      "bloomOrientativo": "Analizar y evaluar; crear si la observación se utiliza para rediseñar o mejorar el producto.",
+      "propositoCierre": "Promover la observación de productos, la retroalimentación basada en criterios y la revisión del propio trabajo (Francek, 2006).",
+      "fuentes": [
+        "Francek, 2006"
+      ],
+      "rolDocente": "Organiza la galería, presenta criterios y preguntas de observación, y orienta comentarios respetuosos y útiles.",
+      "rolEstudiantes": "En equipos, observan los productos, registran comentarios basados en criterios y consideran una mejora para su propio trabajo.",
+      "tiempo": {
+        "minutos": "5-10",
+        "detalle": "5-10 minutos; equipos; productos expuestos en el aula o disponibles en una galería digital."
+      },
+      "evidenciaRetroalimentacion": "Los comentarios y las revisiones muestran cómo se aplican los criterios. Oriente una mejora concreta y vinculada con el trabajo observado.",
+      "adaptaciones": "Utilice pocas preguntas de observación y asegure que todos puedan acceder a los productos, de forma presencial o digital."
+    },
+    {
+      "id": "B08",
+      "codigo": "B08",
+      "nombre": "¿Y qué significa?",
+      "descripcion": "Ante una pregunta de cierre, cada estudiante explica qué significa un concepto, por qué es relevante y cómo podría aplicarse en un ejemplo o situación.",
+      "bloomOrientativo": "Comprender y aplicar; analizar o evaluar si se explican consecuencias o se justifica una decisión.",
+      "propositoCierre": "Favorecer la transferencia al explicar el significado, la relevancia y la posible aplicación del aprendizaje (Fink, 2003).",
+      "fuentes": [
+        "Fink, 2003"
+      ],
+      "rolDocente": "Formula una pregunta que conecte el significado del contenido con su utilidad o aplicación.",
+      "rolEstudiantes": "Individualmente o en parejas, explican por qué importa el concepto y aportan un ejemplo, una aplicación o una consecuencia.",
+      "tiempo": {
+        "minutos": "3-5",
+        "detalle": "3-5 minutos; trabajo individual o en parejas; respuesta oral, escrita o digital."
+      },
+      "evidenciaRetroalimentacion": "La explicación y el ejemplo permiten apreciar si el aprendizaje se transfiere a una situación. Aclare aplicaciones imprecisas o desvinculadas del contenido.",
+      "adaptaciones": "y Relacione la consigna con una situación disciplinar o profesional reconocible para el grupo."
+    },
+    {
+      "id": "B09",
+      "codigo": "B09",
+      "nombre": "Pase el objeto",
+      "descripcion": "Ronda de participación oral en la que un objeto identifica el turno para compartir una idea, pregunta o conclusión vinculada con el contenido.",
+      "bloomOrientativo": "Recordar y comprender; la pregunta focal puede activar otros niveles según la tarea solicitada.",
+      "propositoCierre": "Organizar la participación oral y recuperar ideas, preguntas o conclusiones mediante turnos de palabra (Brookfield & Preskill, 2005).",
+      "fuentes": [
+        "Brookfield & Preskill, 2005"
+      ],
+      "rolDocente": "Plantea una pregunta focal, explica cómo se usarán los turnos y permite pasar el objeto sin intervenir.",
+      "rolEstudiantes": "Quien recibe el objeto comparte una respuesta breve o pasa el turno; todas las personas escuchan las intervenciones.",
+      "tiempo": {
+        "minutos": "5-8",
+        "detalle": "5-8 minutos; preferiblemente grupo pequeño; objeto que identifique el turno o una alternativa virtual equivalente."
+      },
+      "evidenciaRetroalimentacion": "Las intervenciones permiten identificar ideas y dudas. Cierre la ronda con una síntesis conectada con el objetivo de aprendizaje.",
+      "adaptaciones": "Permita pasar el turno, evite solicitar experiencias personales y mantenga la conversación centrada en el contenido académico."
+    },
+    {
+      "id": "B10",
+      "codigo": "B10",
+      "nombre": "Dos logros y una mejora",
+      "descripcion": "Revisión breve de un trabajo en la que se identifican dos logros observables y se plantea una mejora concreta con base en criterios conocidos.",
+      "bloomOrientativo": "Evaluar; crear si la mejora propuesta requiere diseñar una solución concreta.",
+      "propositoCierre": "Reconocer logros y orientar la mejora mediante retroalimentación breve basada en criterios (Black & Wiliam, 1998).",
+      "fuentes": [
+        "Black & Wiliam, 1998"
+      ],
+      "rolDocente": "Recuerda los criterios y modela cómo formular una observación concreta, respetuosa y orientada a mejorar.",
+      "rolEstudiantes": "De forma individual o en parejas, registran dos logros y proponen una mejora para un trabajo propio o de un compañero.",
+      "tiempo": {
+        "minutos": "4-6",
+        "detalle": "4-6 minutos; trabajo individual o en parejas; trabajo propio o de un compañero como objeto de revisión."
+      },
+      "evidenciaRetroalimentacion": "Los dos logros y la mejora constituyen evidencia formativa. Compruebe que la sugerencia sea concreta y se relacione con un criterio.",
+      "adaptaciones": "Defina con claridad qué trabajo se revisará y cuáles criterios se usarán; mantenga el intercambio respetuoso y centrado en la mejora."
+    },
+    {
+      "id": "B11",
+      "codigo": "B11",
+      "nombre": "Pelota reflexiva",
+      "descripcion": "Ronda breve en la que un objeto con preguntas orientadoras organiza los turnos para recuperar un aprendizaje, responder una pregunta o expresar una duda.",
+      "bloomOrientativo": "Recordar y comprender; analizar o evaluar si se explican relaciones o se valoran alternativas.",
+      "propositoCierre": "Facilitar la recuperación de aprendizajes, la expresión de dudas y la reflexión compartida en una ronda estructurada (Brookfield & Preskill, 2005).",
+      "fuentes": [
+        "Brookfield & Preskill, 2005"
+      ],
+      "rolDocente": "Prepara preguntas breves sobre el contenido y organiza la circulación del objeto; permite pasar el turno.",
+      "rolEstudiantes": "Quien recibe el objeto responde una pregunta o expresa una duda relacionada con el contenido; puede pasar y escucha a sus compañeros.",
+      "tiempo": {
+        "minutos": "4-6",
+        "detalle": "4-6 minutos; preferiblemente grupo pequeño; pelota u objeto con preguntas orientadoras."
+      },
+      "evidenciaRetroalimentacion": "Las respuestas permiten recuperar aprendizajes y detectar dudas. Ofrezca una aclaración breve o indique cómo se retomará el tema.",
+      "adaptaciones": "Formule preguntas académicas, no sobre vivencias personales, y ofrezca siempre la posibilidad de pasar el turno."
+    },
+    {
+      "id": "B12",
+      "codigo": "B12",
+      "nombre": "Chequeo del semáforo",
+      "descripcion": "Cada estudiante indica su nivel de comprensión con un color (verde, amarillo o rojo) y, si necesita apoyo, especifica qué aspecto requiere aclaración.",
+      "bloomOrientativo": "Comprender y evaluar la propia comprensión; el color expresa una percepción, no demuestra por sí solo dominio.",
+      "propositoCierre": "Identificar el nivel de comprensión y las necesidades de aclaración para orientar ajustes formativos inmediatos (Black & Wiliam, 1998).",
+      "fuentes": [
+        "Black & Wiliam, 1998"
+      ],
+      "rolDocente": "Explica el significado de cada color y comunica qué tipo de apoyo ofrecerá ante cada respuesta.",
+      "rolEstudiantes": "Seleccionan el color que representa su comprensión e indican, cuando sea necesario, qué requieren aclarar.",
+      "tiempo": {
+        "minutos": "2-4",
+        "detalle": "2-4 minutos; respuesta individual; tarjetas de colores o formulario digital."
+      },
+      "evidenciaRetroalimentacion": "El color y la aclaración orientan ajustes de enseñanza y apoyo. Utilice esta información para actuar, no para asignar una calificación.",
+      "adaptaciones": "Defina una respuesta de apoyo para cada color y permita comunicar necesidades sin exponer públicamente a cada estudiante."
+    },
+    {
+      "id": "B13",
+      "codigo": "B13",
+      "nombre": "Discurso de ascensor",
+      "descripcion": "Intervención oral breve en la que se presenta una idea central, se explica su relevancia y se menciona una posible aplicación en treinta a sesenta segundos.",
+      "bloomOrientativo": "Comprender y aplicar; crear si se formula una propuesta o aplicación original para comunicarla.",
+      "propositoCierre": "Sintetizar y comunicar oralmente una idea central, su relevancia y una aplicación en tiempo breve (Finley, 2014).",
+      "fuentes": [
+        "Finley, 2014"
+      ],
+      "rolDocente": "Ofrece una estructura sencilla para la intervención y delimita el tiempo de preparación y exposición.",
+      "rolEstudiantes": "Individualmente o en parejas, preparan y comunican una síntesis de treinta a sesenta segundos que incluya una aplicación.",
+      "tiempo": {
+        "minutos": "3-5",
+        "detalle": "3-5 minutos de preparación; presentaciones orales individuales o en parejas; audio breve como alternativa virtual."
+      },
+      "evidenciaRetroalimentacion": "La intervención muestra precisión, claridad y conexión con el objetivo. Valore el contenido y la aplicación, además de la expresión oral.",
+      "adaptaciones": "Si no hay tiempo para escuchar a todo el grupo, organice presentaciones por parejas o recoja grabaciones breves."
+    },
+    {
+      "id": "B14",
+      "codigo": "B14",
+      "nombre": "Diario de aprendizaje",
+      "descripcion": "Registro individual y breve que recoge qué se comprendió, qué dificultad surgió y cómo podría aplicarse el aprendizaje.",
+      "bloomOrientativo": "Comprender, evaluar la propia comprensión y aplicar al proponer un uso del aprendizaje.",
+      "propositoCierre": "Promover la reflexión sobre lo comprendido, las dificultades encontradas y las posibilidades de aplicación para orientar el seguimiento del aprendizaje (Moon, 2006).",
+      "fuentes": [
+        "Moon, 2006"
+      ],
+      "rolDocente": "Presenta preguntas breves de reflexión y explica cómo las respuestas contribuirán al seguimiento del aprendizaje.",
+      "rolEstudiantes": "Registran qué comprendieron, qué dificultad encontraron y cómo aplicarían lo aprendido.",
+      "tiempo": {
+        "minutos": "4-6",
+        "detalle": "4-6 minutos; trabajo individual; cuaderno o documento digital."
+      },
+      "evidenciaRetroalimentacion": "El registro orienta la retroalimentación y el autoestudio. Revise patrones de comprensión o dificultad sin exigir una narración extensa en cada sesión.",
+      "adaptaciones": "y Mantenga el diario breve y, si se requiere observar progresos, utilice las mismas preguntas durante un periodo."
+    }
+  ]
+}
